@@ -1,7 +1,6 @@
 import os
 import json
 import copy
-import math
 import random
 import re
 from .utils import *
@@ -163,7 +162,7 @@ def extract_toc_content(content, model=None):
 
     Given text: {content}
 
-    Directly return the full table of contents content. Do not output anything else."""
+    Directly return the full table of contents content.Table of contents may span multiple pages. Do not output anything else."""
 
     response, finish_reason = ChatGPT_API_with_finish_reason(model=model, prompt=prompt)
     
@@ -290,6 +289,8 @@ def toc_transformer(toc_content, model=None):
 
     prompt = init_prompt + '\n Given table of contents\n:' + toc_content
     last_complete, finish_reason = ChatGPT_API_with_finish_reason(model=model, prompt=prompt)
+    print('finish_reason', finish_reason)
+    print('last_complete', last_complete)
     if_complete = check_if_toc_transformation_is_complete(toc_content, last_complete, model)
     if if_complete == "yes" and finish_reason == "finished":
         last_complete = extract_json(last_complete)
@@ -415,41 +416,6 @@ def add_page_offset_to_toc_json(data, offset):
 
 
 
-def page_list_to_group_text(page_contents, token_lengths, max_tokens=20000, overlap_page=1):    
-    num_tokens = sum(token_lengths)
-    
-    if num_tokens <= max_tokens:
-        # merge all pages into one text
-        page_text = "".join(page_contents)
-        return [page_text]
-    
-    subsets = []
-    current_subset = []
-    current_token_count = 0
-
-    expected_parts_num = math.ceil(num_tokens / max_tokens)
-    average_tokens_per_part = math.ceil(((num_tokens / expected_parts_num) + max_tokens) / 2)
-    
-    for i, (page_content, page_tokens) in enumerate(zip(page_contents, token_lengths)):
-        if current_token_count + page_tokens > average_tokens_per_part:
-
-            subsets.append(''.join(current_subset))
-            # Start new subset from overlap if specified
-            overlap_start = max(i - overlap_page, 0)
-            current_subset = page_contents[overlap_start:i]
-            current_token_count = sum(token_lengths[overlap_start:i])
-        
-        # Add current page to the subset
-        current_subset.append(page_content)
-        current_token_count += page_tokens
-
-    # Add the last subset if it contains any pages
-    if current_subset:
-        subsets.append(''.join(current_subset))
-    
-    print('divide page_list to groups', len(subsets))
-    return subsets
-
 def add_page_number_to_toc(part, structure, model=None):
     fill_prompt_seq = """
     You are given an JSON structure of a document and a partial part of the document. Your task is to check if the title that is described in the structure is started in the partial given document.
@@ -496,8 +462,15 @@ def remove_first_physical_index_section(text):
     return text
 
 ### add verify completeness
-def generate_toc_continue(toc_content, part, model="gpt-4o-2024-11-20"):
+def generate_toc_continue(toc_content, part, model="qwen3-vl"):
     print('start generate_toc_continue')
+    
+    # Context Optimization: Only show the last 20 items to maintain continuity
+    # This prevents the prompt from exploding as the TOC grows
+    toc_history = toc_content
+    if isinstance(toc_content, list) and len(toc_content) > 20:
+        toc_history = toc_content[-20:]
+        
     prompt = """
     You are an expert in extracting hierarchical tree structure.
     You are given a tree structure of the previous part and the text of the current part.
@@ -566,19 +539,18 @@ def generate_toc_init(part, model=None):
         raise Exception(f'finish reason: {finish_reason}')
 
 def process_no_toc(page_list, start_index=1, model=None, logger=None):
-    page_contents=[]
-    token_lengths=[]
+    # Simply concatenate all page content without token-based splitting
+    # Let the LLM backend handle token limits naturally
+    page_contents = []
     for page_index in range(start_index, start_index+len(page_list)):
         page_text = f"<physical_index_{page_index}>\n{page_list[page_index-start_index][0]}\n<physical_index_{page_index}>\n\n"
         page_contents.append(page_text)
-        token_lengths.append(count_tokens(page_text, model))
-    group_texts = page_list_to_group_text(page_contents, token_lengths)
-    logger.info(f'len(group_texts): {len(group_texts)}')
-
-    toc_with_page_number= generate_toc_init(group_texts[0], model)
-    for group_text in group_texts[1:]:
-        toc_with_page_number_additional = generate_toc_continue(toc_with_page_number, group_text, model)    
-        toc_with_page_number.extend(toc_with_page_number_additional)
+    
+    # Join all content - backend will handle token limits
+    full_text = "".join(page_contents)
+    logger.info(f'Processing full text length: {len(full_text)} chars')
+    
+    toc_with_page_number = generate_toc_init(full_text, model)
     logger.info(f'generate_toc: {toc_with_page_number}')
 
     toc_with_page_number = convert_physical_index_to_int(toc_with_page_number)
@@ -587,21 +559,22 @@ def process_no_toc(page_list, start_index=1, model=None, logger=None):
     return toc_with_page_number
 
 def process_toc_no_page_numbers(toc_content, toc_page_list, page_list,  start_index=1, model=None, logger=None):
-    page_contents=[]
-    token_lengths=[]
+    # Simply concatenate page content without token-based splitting
+    # Let the LLM backend handle token limits naturally
     toc_content = toc_transformer(toc_content, model)
     logger.info(f'toc_transformer: {toc_content}')
+    
+    page_contents = []
     for page_index in range(start_index, start_index+len(page_list)):
         page_text = f"<physical_index_{page_index}>\n{page_list[page_index-start_index][0]}\n<physical_index_{page_index}>\n\n"
         page_contents.append(page_text)
-        token_lengths.append(count_tokens(page_text, model))
     
-    group_texts = page_list_to_group_text(page_contents, token_lengths)
-    logger.info(f'len(group_texts): {len(group_texts)}')
+    # Join all content - backend will handle token limits
+    full_text = "".join(page_contents)
+    logger.info(f'Processing full text length: {len(full_text)} chars')
 
-    toc_with_page_number=copy.deepcopy(toc_content)
-    for group_text in group_texts:
-        toc_with_page_number = add_page_number_to_toc(group_text, toc_with_page_number, model)
+    toc_with_page_number = copy.deepcopy(toc_content)
+    toc_with_page_number = add_page_number_to_toc(full_text, toc_with_page_number, model)
     logger.info(f'add_page_number_to_toc: {toc_with_page_number}')
 
     toc_with_page_number = convert_physical_index_to_int(toc_with_page_number)
@@ -729,7 +702,7 @@ def check_toc(page_list, opt=None):
 
 
 ################### fix incorrect toc #########################################################
-def single_toc_item_index_fixer(section_title, content, model="gpt-4o-2024-11-20"):
+def single_toc_item_index_fixer(section_title, content, model="qwen3-vl"):
     tob_extractor_prompt = """
     You are given a section title and several pages of a document, your job is to find the physical index of the start page of the section in the partial document.
 
@@ -993,21 +966,36 @@ async def process_large_node_recursively(node, page_list, opt=None, logger=None)
     node_page_list = page_list[node['start_index']-1:node['end_index']]
     token_num = sum([page[1] for page in node_page_list])
     
-    if node['end_index'] - node['start_index'] > opt.max_page_num_each_node and token_num >= opt.max_token_num_each_node:
+    if node['end_index'] - node['start_index'] > opt.max_page_num_each_node or token_num >= opt.max_token_num_each_node:
         print('large node:', node['title'], 'start_index:', node['start_index'], 'end_index:', node['end_index'], 'token_num:', token_num)
 
-        node_toc_tree = await meta_processor(node_page_list, mode='process_no_toc', start_index=node['start_index'], opt=opt, logger=logger)
-        node_toc_tree = await check_title_appearance_in_start_concurrent(node_toc_tree, page_list, model=opt.model, logger=logger)
+        # Process the node range in smaller chunks to avoid token limits
+        all_toc_items = []
+        current_start = node['start_index']
         
-        # Filter out items with None physical_index before post_processing
-        valid_node_toc_items = [item for item in node_toc_tree if item.get('physical_index') is not None]
+        while current_start <= node['end_index']:
+            # Calculate chunk bounds
+            chunk_end = min(current_start + opt.max_page_num_each_node - 1, node['end_index'])
+            chunk_page_list = page_list[current_start-1:chunk_end]
+            
+            # Process this chunk
+            chunk_toc = await meta_processor(chunk_page_list, mode='process_no_toc', start_index=current_start, opt=opt, logger=logger)
+            chunk_toc = await check_title_appearance_in_start_concurrent(chunk_toc, page_list, model=opt.model, logger=logger)
+            
+            # Filter valid items
+            valid_items = [item for item in chunk_toc if item.get('physical_index') is not None]
+            all_toc_items.extend(valid_items)
+            
+            # Move to next chunk - skip pages we've already processed
+            current_start = chunk_end + 1
         
-        if valid_node_toc_items and node['title'].strip() == valid_node_toc_items[0]['title'].strip():
-            node['nodes'] = post_processing(valid_node_toc_items[1:], node['end_index'])
-            node['end_index'] = valid_node_toc_items[1]['start_index'] if len(valid_node_toc_items) > 1 else node['end_index']
+        # Post-process all collected items
+        if all_toc_items and node['title'].strip() == all_toc_items[0]['title'].strip():
+            node['nodes'] = post_processing(all_toc_items[1:], node['end_index'])
+            node['end_index'] = all_toc_items[1]['start_index'] if len(all_toc_items) > 1 else node['end_index']
         else:
-            node['nodes'] = post_processing(valid_node_toc_items, node['end_index'])
-            node['end_index'] = valid_node_toc_items[0]['start_index'] if valid_node_toc_items else node['end_index']
+            node['nodes'] = post_processing(all_toc_items, node['end_index'])
+            node['end_index'] = all_toc_items[0]['start_index'] if all_toc_items else node['end_index']
         
     if 'nodes' in node and node['nodes']:
         tasks = [
