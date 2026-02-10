@@ -1,0 +1,12 @@
+{
+  "doc_name": "sample.pdf",
+  "structure": [
+    {
+      "title": "Sample PDF",
+      "start_index": 1,
+      "end_index": 1,
+      "node_id": "0000",
+      "summary": "The partial document is a sample PDF containing placeholder text (Lorem ipsum) commonly used in design and publishing. It includes a mix of playful content (\u201cFun fun fun\u201d) and structured, pseudo-legal or academic-sounding Latin text. The document appears to be a basic template or demonstration file, possibly for testing PDF rendering or layout, with no specific subject matter or actionable content."
+    }
+  ]
+}

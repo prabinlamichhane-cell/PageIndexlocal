@@ -1,0 +1,964 @@
+{
+  "doc_name": "test2.pdf",
+  "structure": [
+    {
+      "title": "Preface",
+      "start_index": 1,
+      "end_index": 5,
+      "node_id": "0000",
+      "summary": "The partial document is the introduction and table of contents of the \u201cInflation Report\u201d published by Nepal Rastra Bank (NRB). It explains the importance of inflation as a macroeconomic indicator, its role in monetary policy, and the methodology behind its computation. The report aims to enhance public understanding of inflation, assess trends and drivers in Nepal for fiscal year 2022\u201323, and present insights from inflation expectations surveys. It also includes acknowledgments to key contributors and outlines detailed sections covering price statistics, inflation trends, subgroup-wise analysis (food and non-food), regional inflation, decomposition, comparisons with India, and inflation outlooks with supporting tables and figures."
+    },
+    {
+      "title": "Background",
+      "start_index": 6,
+      "end_index": 7,
+      "node_id": "0001",
+      "summary": "The partial document outlines Nepal Rastra Bank\u2019s (NRB) role in formulating monetary and foreign exchange policies to maintain price stability and achieve sustainable balance of payments. It explains inflation as a sustained rise in the Consumer Price Index (CPI), emphasizing its importance for monetary policy, economic stability, and growth. The document traces the historical development of price collection in Nepal, beginning in 1902 and formalizing systematic data collection since 2013 B.S., with the first nationwide household budget survey in 1973/74. It details the current methodology for compiling price statistics and computing inflation, including the use of a base year (2014\u201315), expenditure-based weights from the fifth household budget survey, and a geometric weighted average method to aggregate elementary indices. The CPI basket includes 496 goods and services covering 97% of household expenditure, categorized under COICOP. The report also includes an analysis of inflation factors during fiscal year 2022\u201323, a comparison of inflation trends between Nepal and India, an inflation outlook for 2023\u201324, and findings from the Inflation Expectation Survey."
+    },
+    {
+      "title": "Compilation of Price Statistics and Computation of Inflation",
+      "start_index": 7,
+      "end_index": 8,
+      "node_id": "0002",
+      "summary": "The partial document outlines the methodology and structure of Nepal Rastra Bank\u2019s (NRB) Consumer Price Index (CPI) computation, which is used to measure inflation. It details the challenges in compiling an accurate CPI, including selection of base year, basket composition, item weighting, geographical coverage, data collection from outlets, handling missing or seasonal data, and aggregation techniques. The document highlights NRB\u2019s historical role in price statistics, beginning with expenditure-based weights derived from the 1973/74 household budget survey, and subsequent updates every decade. The current CPI, using fiscal year 2014\u201315 as base, is based on the fifth household budget survey and employs a geometric weighted average method to aggregate elementary indices. The CPI basket comprises 496 goods and services, categorized under COICOP into two main groups: Food and Beverage (43.91% weight) and Non-food and Services (56.09% weight). Each group is further subdivided into specific subgroups with detailed item counts and weights. Prices are collected from 60 market centers across 50 districts, grouped into four territorial areas (Mountain, Hill, Terai, Kathmandu Valley), enabling the computation of both national and territorial price indices. The document also references annexes for detailed subgroup data."
+    },
+    {
+      "title": "Inflation Trend in Nepal",
+      "start_index": 9,
+      "end_index": 11,
+      "node_id": "0003",
+      "summary": "The partial document covers the geographic and frequency-based composition of Nepal\u2019s Consumer Price Index (CPI), including regional distribution of market centers and assigned weights, the frequency of price data collection for 496 goods and services (weekly, monthly, quarterly), and a historical analysis of inflation trends in Nepal over five decades. It details three distinct inflationary periods tied to economic liberalization and political changes, highlighting average inflation rates, food and non-food inflation components, and key drivers such as currency devaluation, fiscal policy, commodity price shocks, and monetary expansion. The document also references supporting visualizations and annexes for further detail."
+    },
+    {
+      "title": "Developments in Inflation in 2022 -23",
+      "start_index": 12,
+      "end_index": 13,
+      "node_id": "0004",
+      "summary": "The partial document analyzes inflation trends in Nepal from the early 2000s to 2022-23, highlighting key phases: a period of low inflation (below 5% for six consecutive years, peaking at 2.43% in 2000-01) driven by favorable supply, stable Indian prices, and good weather; a subsequent period (2006-07 to 2022-23) with an average annual inflation rate of 7.41%, marked by spikes (e.g., 12.63% in 2008-09 due to supply shocks and 9.93% in 2015-16 due to political unrest and the 2015 earthquake); and a detailed analysis of 2022-23, where inflation averaged 7.74% (slightly above target), with non-food inflation (8.62%) outpacing food inflation (6.62%), showing monthly and quarterly fluctuations, with overall inflation converging around 7.4% by year-end."
+    },
+    {
+      "title": "Subgroup wise Inflation",
+      "start_index": 14,
+      "end_index": 14,
+      "nodes": [
+        {
+          "title": "Food and Beverage Inflation",
+          "start_index": 14,
+          "end_index": 14,
+          "nodes": [
+            {
+              "title": "Fruit and Vegetable Prices",
+              "start_index": 14,
+              "end_index": 14,
+              "node_id": "0007",
+              "summary": "The partial document analyzes subgroup-wise inflation within the Food and Beverage category for the fiscal year 2022-23. It highlights that 12 out of 13 subgroups experienced upward price growth, with the vegetable subgroup being the only one to show a slight decline of 0.9%. Key trends include acceleration in subgroups like Spices, Restaurants and Hotels, and Cereal grains, while others such as Ghee and oil, Meat and Fish, Pulses and Legumes, and Non-alcoholic drinks and Fruit saw deceleration. A detailed breakdown of Fruit and Vegetable prices shows initial double-digit growth in Q1 2022-23, driven by rising prices of specific fruits, followed by moderation and eventual stability around 1% growth by Q4, influenced by declining prices of various fruits and vegetables. The document also references a visual chart (Figure 7) illustrating annual inflation across these subgroups."
+            },
+            {
+              "title": "Cereals, Pulses and Sugar Items Prices",
+              "start_index": 15,
+              "end_index": 15,
+              "node_id": "0008",
+              "summary": "The partial document analyzes price trends for vegetables, cereals, pulses, and sugar items during the fiscal year 2022-23. It highlights a downward trend in vegetable prices in the second and third quarters due to declining prices of items like onions, tomatoes, and cabbage, followed by a slight recovery in later quarters driven by rising prices of potatoes and cauliflower. It also notes the impact of a 13% VAT on imported vegetables introduced in the 2023-24 federal budget, which caused price spikes for items like dry onions. For cereals and their products, the price index showed consistent upward growth, especially in the third and fourth quarters, driven by rising prices of rice, flour, and processed items, with an annual average growth rate of 10.7%. In contrast, the pulses and legumes subgroup experienced a declining trend, primarily due to moderated prices of legumes like chana dal and chickpeas. The document references accompanying figures illustrating the price indexes for vegetables, fruits, cereals, pulses, and sugar items during the period."
+            },
+            {
+              "title": "Ghee oil and Spices Prices",
+              "start_index": 16,
+              "end_index": 16,
+              "node_id": "0009",
+              "summary": "The partial document analyzes price trends for sugar and sugar products, ghee and oil, and spices during fiscal year 2022\u201323. Sugar and sugar products showed a consistent downward trend with a 6.2% annual average growth rate. The ghee and oil subgroup exhibited a mixed trajectory, starting with high growth (>10%) but later declining, ending with near-zero annual growth (0.03%) due to factors like government import concessions and global market relief. The spices subgroup saw moderate early growth, followed by sharp double-digit inflation (34.6% in the final quarter), driven by rising prices of key spices like cumin, dry ginger, turmeric, chili powder, and others, influenced by supply constraints and heightened demand."
+            },
+            {
+              "title": "Alcoholic, Non -alcoholic drinks, Tobacco and Restaurant Prices",
+              "start_index": 17,
+              "end_index": 17,
+              "node_id": "0010",
+              "summary": "The partial document analyzes price trends for various consumer goods categories during fiscal years 2022\u201323. Key points include: alcoholic drinks showed a declining trend overall (8.6% annual growth), temporarily rising due to tax hikes; non-alcoholic drinks also declined (6.9% growth); tobacco prices rose (9.9% annual growth), driven by increased prices of specific products; restaurant and hotel prices surged at a double-digit rate (14.4% annual growth), fueled by price hikes in popular food items. Additionally, meat and fish prices fluctuated, with an overall 3.1% annual growth, while milk products and eggs showed consistent growth throughout the year. The document includes supporting figures (Figures 11 and 12) visualizing price index trends for these categories."
+            },
+            {
+              "title": "Meat, Fish, Milk Products and Eggs Prices",
+              "start_index": 17,
+              "end_index": 18,
+              "node_id": "0011",
+              "summary": "The partial document analyzes inflation trends across various consumer goods and services during fiscal year 2022\u201323. Key sections cover alcoholic and non-alcoholic drinks, tobacco, restaurant prices, meat and fish, milk products, and eggs, with detailed growth rates and seasonal fluctuations. Alcoholic and non-alcoholic drinks showed declining trends, while tobacco and restaurant prices rose significantly. Meat and fish prices fluctuated, while milk and eggs saw steady growth. The non-food inflation section highlights that most subgroups experienced higher inflation compared to the previous year, with notable increases in health, housing, utilities, recreation, and miscellaneous goods, while transportation and communication saw deceleration. Subgroups like clothes, housing, utilities, and health-related items also show stable to rising inflation rates, influenced by factors such as fuel, rent, and service fees. The document includes supporting figures illustrating inflation trends across these categories."
+            }
+          ],
+          "node_id": "0006",
+          "summary": "The partial document analyzes subgroup-wise inflation within the Food and Beverage category for the fiscal year 2022-23. It highlights that 12 out of 13 subgroups experienced upward price index growth, with the vegetable subgroup being the only one to show a slight decline of 0.9%. Key trends include acceleration in subgroups like Spices, Restaurants and Hotels, and Cereal grains, while others such as Ghee and oil, Meat and Fish, Pulses and Legumes, and Non-alcoholic drinks and Fruit saw decelerated growth. A detailed analysis of Fruit and Vegetable prices reveals that fruit prices initially surged due to rising prices of bananas, apples, and mangoes, then moderated and stabilized around 1% growth by the final quarter, influenced by declining prices of various fruits. Vegetable prices also surged initially due to rising prices of potatoes, tomatoes, broccoli, and cucumbers, but the document notes further analysis in Figure 7."
+        },
+        {
+          "title": "Non-Food Inflation",
+          "start_index": 18,
+          "end_index": 17,
+          "nodes": [
+            {
+              "title": "Clothes, Housing, Furnishing and Health related Prices",
+              "start_index": 18,
+              "end_index": 18,
+              "node_id": "0013",
+              "summary": "The partial document discusses inflation trends within the non-food group for fiscal year 2022-23, highlighting that 7 out of 9 subgroups showed upward price growth. It notes acceleration in subgroups like health, housing and utilities, recreation and culture, and miscellaneous goods and services, while transportation and communication saw deceleration. Specific focus is given to clothes and footwear (6.9% annual growth), housing and utilities (8.7% annual growth, driven by LPG, kerosene, rent, and garbage fees), and references to associated figures illustrating annual inflation across non-food subgroups."
+            },
+            {
+              "title": "Transportation and communication Prices",
+              "start_index": 19,
+              "end_index": 21,
+              "node_id": "0014",
+              "summary": "The partial document analyzes inflation trends across key consumer price subgroups in Nepal during fiscal year 2022\u201323. It highlights stable inflation in furnishing and household equipment (8.6% annual average) and health (10% annual average), with health inflation driven by rising medical service costs. Transportation prices surged initially (22.8% in Q1) but moderated to 13.5% annually, largely due to falling petroleum product prices. Communication inflation remained stable at 1.4%. Recreation, education, and miscellaneous categories showed stable trends until the final quarter, where inflation spiked due to textbook price hikes, education fee increases, and surging prices of gold and silver. The document also notes regional inflation variations, with the Terai region experiencing slightly higher inflation (5.73%) than the Mountain region (5.18%), while Kathmandu and Hill regions averaged 5.68%. Food and beverage inflation varied regionally, with Hill and Terai slightly above the national average of 5.71%."
+            },
+            {
+              "title": "Recreation, Education and Miscellaneous Prices",
+              "start_index": 21,
+              "end_index": 21,
+              "node_id": "0015",
+              "summary": "The partial document discusses inflation trends in the Recreation, Education, and Miscellaneous categories during the first three quarters and the final quarter of fiscal year 2022-23. Prices in these sectors remained stable initially but surged into double digits in the last quarter, driven by increases in textbook and exercise book prices (Recreation), admission and monthly fees (Education), and gold, silver, and other miscellaneous items. The document also presents regional inflation data for Nepal over five fiscal years, showing an overall single-digit average of 5.69%, with slight regional variations: Terai at 5.73%, Mountain at 5.18%, and Kathmandu and Hill regions at 5.68%. Food and beverage inflation also varied regionally, with Hill and Terai slightly above the national average, while Kathmandu and Mountain regions recorded lower rates. A figure (Figure 17) is referenced to illustrate the price index trends in Recreation, Education, and Miscellaneous for 2022-23."
+            }
+          ],
+          "node_id": "0012",
+          "summary": "The partial document does not contain any text to analyze or summarize."
+        }
+      ],
+      "node_id": "0005",
+      "summary": "The partial document analyzes subgroup-wise inflation within the Food and Beverage category for the fiscal year 2022-23. It highlights that 12 out of 13 subgroups experienced upward trends in annual average price index growth, with the vegetable subgroup being the only exception, showing a 0.9% decline. Notable accelerations were seen in subgroups like Spices, Restaurants and Hotels, and Cereal grains and their products, while others such as Ghee and oil, Meat and Fish, Pulses and Legumes, and Non-alcoholic drinks and Fruit saw deceleration. A detailed breakdown of Fruit and Vegetable prices reveals that fruit prices initially surged due to rising prices of bananas, apples, and mangoes, then moderated and stabilized around 1% growth by the final quarter, influenced by declining prices of various fruits. Vegetable prices also surged initially due to rising prices of potatoes, tomatoes, broccoli, and cucumbers, but the document notes further analysis in Figure 7."
+    },
+    {
+      "title": "Inflation across Regions",
+      "start_index": 21,
+      "end_index": 22,
+      "node_id": "0016",
+      "summary": "The partial document analyzes inflation trends in Nepal, focusing on the Recreation, Education, and Miscellaneous categories, and regional inflation disparities across Nepal\u2019s four main geographic regions\u2014Terai, Hill, Kathmandu Valley, and Mountain\u2014over the fiscal year 2022\u201323 and the preceding five years. It highlights that while price indices for recreation, education, and miscellaneous goods remained stable in the first three quarters of 2022\u201323, they surged in the final quarter due to specific factors: textbook and exercise book price hikes for recreation/education, and increases in admission and monthly fees for education, and price hikes in gold, silver, and other items for miscellaneous goods. Regionally, Nepal maintained single-digit overall inflation (5.69%) over five years, with Terai (5.73%) and Hill (5.68%) slightly above the national average, while Mountain (5.18%) was below. Food and beverage inflation varied regionally, with Hill and Terai slightly higher than the national average (5.71%), while Kathmandu and Mountain recorded lower rates. Non-food and beverage inflation also showed regional variation, with Kathmandu and Terai slightly above the national average (5.69%), while Mountain and Hill were below. In 2022\u201323, all regions experienced higher inflation than in 2021\u201322, with Terai leading at 8%, followed by Hill (7.56%), Kathmandu (7.55%), and Mountain (7.12%). Initially, Terai and Hill had inflation rates above the national average, while Kathmandu and Mountain were below. The document includes supporting figures and tables to illustrate regional inflation comparisons and trends over time."
+    },
+    {
+      "title": "Decomposition of Inflation",
+      "start_index": 23,
+      "end_index": 26,
+      "node_id": "0017",
+      "summary": "The partial document analyzes inflation dynamics in Nepal during the fiscal year 2022\u201323, focusing on decomposition of the annual inflation rate into contributing product categories using a methodology from Statistics Netherlands (CBS). It highlights that Food and Beverages was the primary driver, contributing 36.3% to the 7.74% annual average inflation rate, followed by Housing and Utilities (24.2%), Education (9.0%), Transportation (8.7%), and other categories (21.9%). The document also presents monthly trends showing varying contributions across categories throughout the year. Additionally, it emphasizes the significant influence of Indian inflation on Nepal\u2019s inflation due to trade, border proximity, fixed exchange rates, and limited domestic production, with econometric evidence showing a 0.72% increase in Nepal\u2019s inflation for every 1% increase in India\u2019s inflation. The document compares Nepal\u2019s and India\u2019s inflation rates over the fiscal year and the past five years, noting that Nepal\u2019s inflation consistently exceeded India\u2019s, except in 2020\u201321, and that both countries experienced inflation peaks in July 2023."
+    },
+    {
+      "title": "Inflation in India and Nepal",
+      "start_index": 26,
+      "end_index": 27,
+      "node_id": "0018",
+      "summary": "The partial document compares inflation trends in India and Nepal during the fiscal year 2022\u201323, highlighting that Nepal\u2019s Consumer Price Index (CPI) inflation consistently outpaced India\u2019s, with Nepal averaging 7.74% and India 6.06%. Both countries saw inflation peaks and troughs, with Nepal\u2019s CPI peaking at 8.64% and India\u2019s surging to 7.44% in July 2023, driven by vegetable and spice price increases. The document also notes that Nepal\u2019s wholesale price inflation (WPI) averaged 8.47%, significantly higher than India\u2019s 3.59%, with Nepal\u2019s WPI reaching a high of 14% in September 2022 before declining. A five-year trend analysis shows Nepal\u2019s CPI inflation has generally been higher than India\u2019s, except in 2020\u201321. The document concludes with an inflation outlook for 2023\u201324, setting an indicative target of 6.5% for Nepal, supported by a fan chart visualization that illustrates forecast uncertainty and probability distributions."
+    },
+    {
+      "title": "Inflation Outlook",
+      "start_index": 27,
+      "end_index": 29,
+      "node_id": "0019",
+      "summary": "The partial document analyzes wholesale price inflation trends in Nepal and India during fiscal year 2022\u201323, highlighting Nepal\u2019s higher inflation rate (8.47%) compared to India\u2019s (3.59%), with Nepal\u2019s WPI peaking at 14% in September 2022 and declining to 3.1% by June 2023, while India\u2019s inflation turned negative from April 2023. It outlines the inflation outlook for 2023\u201324, setting an indicative target of 6.5%, supported by factors such as monetary policy, global trends, and base effects. The document introduces the inflation fan chart as a visualization tool, explaining its three probability bands (50%, 70%, 90%) to depict uncertainty and risk. It also details inflation drivers for 2023\u201324, including upward pressures from petroleum, transport, and food prices in Q1, followed by moderation in Q2 due to falling prices, and potential inflationary pressures in Q3 from cereals, milk, pulses, and base effects, with an expected moderation by Q4. Additionally, the document discusses inflation expectations, their economic significance, and the National Bank of Nepal\u2019s (NRB) inflation expectation surveys, which began in early 2021 and expanded in scope and sample size across major cities and markets."
+    },
+    {
+      "title": "Inflation Expectation",
+      "start_index": 29,
+      "end_index": 30,
+      "nodes": [
+        {
+          "title": "Observation on Inflation expectation of prices for three months ahead.",
+          "start_index": 30,
+          "end_index": 30,
+          "node_id": "0021",
+          "summary": "The partial document analyzes inflation expectations across different time horizons\u2014three months and one year ahead\u2014based on survey data from mid-2021 to mid-2023. It highlights a general decline in expectations for price increases over time, with notable shifts: for the three-month horizon, the proportion anticipating price increases fell from 94.7% to 84.6% before slightly rising to 88.8%; expectations for prices remaining stable or increasing above current levels also shifted, with a steady decline in those expecting above-current increases and a rise in those expecting below-current increases. A small but consistent minority (around 10%) expect no price change, while deflation expectations remain negligible. Food prices show the strongest inflation expectations (around 90%), compared to non-food and services (80%) and a steady decline in real estate price expectations. For the one-year horizon, inflation expectations remain high, consistently above 90%, peaking at 97.1% in early 2022 before moderating to 92% by mid-2023. The document references detailed product-specific data in Annex 7."
+        },
+        {
+          "title": "Observation on Inflation expectation of price s for One year ahead.",
+          "start_index": 30,
+          "end_index": 31,
+          "node_id": "0022",
+          "summary": "The partial document analyzes public inflation expectations across different time horizons\u2014three months and one year ahead\u2014using survey data from mid-2021 to mid-2023. Key findings include a general decline in the proportion of respondents expecting price increases over time, with notable shifts in expectations for food, non-food/services, and real estate. Food prices consistently show the highest inflation expectations, while real estate expectations have steadily declined. A small but growing share of respondents anticipate no price change or deflation. The document also presents trends in mean and median inflation perceptions, which peaked around mid-2022 and have since moderated. Detailed product-specific inflation expectations are referenced in Annexes 7 and 8."
+        },
+        {
+          "title": "Observation on Mean and Median Inflation expectation",
+          "start_index": 31,
+          "end_index": 32,
+          "node_id": "0023",
+          "summary": "The partial document analyzes evolving household inflation and price expectations over time, focusing on trends from mid-2021 to mid-2023. Key findings include a steady decline in the proportion of respondents expecting price increases exceeding current rates, while those anticipating slower increases or no change have risen. Approximately 40% consistently expect prices to remain stable. Expectations for food inflation remain significantly higher than for non-food and services. Real estate price expectations have declined sharply from 91.3% in mid-2021 to 65.5% by mid-2023. Household inflation perceptions, both mean and median, peaked around 14% in mid-2022 and have since moderated to around 12%. The document also presents graphical comparisons of current inflation perception versus short- and long-term expectations, showing convergence and divergence patterns over time. Detailed survey results are referenced in Annexes 8 and 9."
+        },
+        {
+          "title": "Graphical Presentation of Median Inflation perception and expectation rate",
+          "start_index": 32,
+          "end_index": 32,
+          "nodes": [
+            {
+              "title": "Figure 25: Median Inflation Rate -Perception and Three Months Ahead Expectation",
+              "start_index": 32,
+              "end_index": 33,
+              "node_id": "0025",
+              "summary": "The partial document discusses trends in household inflation perceptions and expectations over time, focusing on median inflation rates based on current perception, three-month-ahead expectations, and one-year-ahead expectations. It highlights key turning points, such as inflation perceptions rising to 14% in mid-April 2022 and stabilizing at 12% from mid-October 2022. Graphical representations (Fig 2.5 and Fig 2.6) show how current inflation perception initially lagged behind expectations for both the three-month and one-year horizons, but later surpassed them before converging again around 12%. Notable convergence points include 8% in mid-October 2021\u201322 for the three-month horizon and 10% in mid-January 2021\u201322 for the one-year horizon. The document also notes that inflation perception briefly exceeded one-year expectations in mid-July 2022 before returning to alignment. Detailed survey results are referenced in Annex 9."
+            },
+            {
+              "title": "Figure 26: Median Inflation Rate -Perception and One Year Ahead Expectation",
+              "start_index": 33,
+              "end_index": 34,
+              "node_id": "0026",
+              "summary": "The partial document includes a chart (Figure 26) illustrating the median inflation rate based on public perception and one-year-ahead expectations across various midpoints from 2021 to 2023. It also presents two annexes: Annex 1 summarizes the Household Budget Surveys (HBS) in Nepal, detailing survey periods, geographic coverage, number of market centers, sample households, and total population across five survey rounds; Annex 2 outlines the frequency of price collection by subgroups (e.g., food, housing, transport) across weekly, monthly, and quarterly intervals, with totals provided."
+            },
+            {
+              "title": "Annex 1: Summary of Household Budget Surveys (HBS) in Nepal",
+              "start_index": 34,
+              "end_index": 34,
+              "nodes": [
+                {
+                  "title": "Annex 2: Frequency of the price collection",
+                  "start_index": 34,
+                  "end_index": 35,
+                  "node_id": "0028",
+                  "summary": "The partial document presents four annexes detailing Nepal\u2019s Household Budget Surveys (HBS) and related economic data. Annex 1 summarizes five HBS conducted between 1973/74 and 2014/15, providing survey periods, geographic coverage (rural/urban), number of market centers, sample households, total population, and total households for each survey. Annex 2 outlines the frequency of price collection for 12 major expenditure subgroups, categorized by collection intervals (weekly, monthly, quarterly), with a total of 496 price points. Annex 3 details the number of goods and services under the Food and Beverage category (192 items) and their respective weight percentages (summing to 43.91%). Annex 4 lists the number of goods and services under Non-Food and Services (304 items) and their weight percentages (summing to 56.09%). Together, these annexes provide a comprehensive overview of household expenditure composition, price data collection frequency, and demographic-economic trends over time in Nepal."
+                },
+                {
+                  "title": "Annex 3: Number of Goods and services and their weight under Food and Beverage",
+                  "start_index": 35,
+                  "end_index": 35,
+                  "node_id": "0029",
+                  "summary": "The partial document presents two annexes detailing the number of goods and services, along with their respective weights (in percentages), categorized under Food and Beverage and Non-food and Services. Annex 3 covers 13 subgroups within Food and Beverage, totaling 192 goods/services with a combined weight of 43.91%. Annex 4 covers 9 subgroups within Non-food and Services, totaling 304 goods/services with a combined weight of 56.09%. The data provides a breakdown of the relative importance of each category within their respective sectors."
+                },
+                {
+                  "title": "Annex 4: Number of Goods and Services and their weight under Non -food and services",
+                  "start_index": 35,
+                  "end_index": 36,
+                  "node_id": "0030",
+                  "summary": "The partial document presents three annexes detailing the composition and price index trends of consumer goods and services in Nepal. Annex 3 categorizes food and beverage items into 13 subgroups, listing the number of goods and their respective weight percentages in the overall basket (totaling 43.91%). Annex 4 similarly details non-food and services, with 9 subgroups and a total weight of 56.09%. Annex 5 provides the National Consumer Price Index (base year 2014/15 = 100) from fiscal year 1973/74 to 2005/06, including separate indices and percentage changes for food and beverages, non-food and services, and the overall index."
+                },
+                {
+                  "title": "Annex 5: National Consumer Price Index",
+                  "start_index": 36,
+                  "end_index": 38,
+                  "node_id": "0031",
+                  "summary": "The partial document presents data on the National Consumer Price Index (CPI) for Nepal, with the base year 2014/15 set at 100. It includes annual CPI indices and year-over-year percentage changes for overall prices, as well as separate categories for Food and Beverages and Non-Food and Services from fiscal year 1973/74 through 2022/23. Additionally, Annex 6 provides a detailed monthly breakdown of CPI components for FY 2022/23, including weights and inflation rates for various food and non-food categories such as cereals, pulses, vegetables, meat, housing, and clothing. The data illustrates inflation trends over time, highlighting periods of high inflation and fluctuations across different consumer goods and services."
+                },
+                {
+                  "title": "Annex 6: National Consumer Price Index in 2022 -23",
+                  "start_index": 38,
+                  "end_index": 40,
+                  "node_id": "0032",
+                  "summary": "The partial document presents data on the National Consumer Price Index (CPI) for FY 2022-23, with base year 2014/15 = 100. It details monthly inflation trends across food and non-food categories, including sub-groups like cereals, pulses, vegetables, meat, milk, fruits, and services such as housing, transport, and education. The data includes year-over-year percentage changes and monthly averages. Additionally, it includes Annex 7, which contains survey-based expectations of future product price movements (three months ahead), categorized by general and food product expectations, with percentages of respondents forecasting price increases, stability, or declines at varying rates."
+                },
+                {
+                  "title": "Annex 7: Product -wise Expectati ons of Prices for Three Months a head",
+                  "start_index": 40,
+                  "end_index": 42,
+                  "node_id": "0033",
+                  "summary": "The partial document presents Annex 7, which details product-wise expectations of prices for three months ahead, based on survey data collected across multiple time periods (from Mid-Feb 2021 to Mid-July 2023). It categorizes price expectations into three main groups: price increases (at more than, similar to, or less than current rates), no changes in prices, and declines in prices. The data is broken down by product categories including General Estimate, Food Products, Cereal grains, pulses, sugar and spices, Vegetables and Fruits, Fish, Meat, Milk, Ghee and Oil, Drinks and Tobacco, Hotel and Restaurant, Non-Food and Services, and Real Estate (Housing) prices. For each category and time period, it provides the percentage of respondents who expect each type of price movement, along with the standard error (SE) of the estimate. The data reflects market sentiment and inflation expectations across various sectors of the economy."
+                }
+              ],
+              "node_id": "0027",
+              "summary": "The partial document presents two annexes from Nepal\u2019s Household Budget Surveys (HBS). Annex 1 details the survey periods (1973/74 to 2014/15), geographic coverage (rural and urban), number of market centers, sample households, total population, and total households for each survey round. Annex 2 outlines the frequency of price collection across 12 subgroups (e.g., food, clothing, housing, education, etc.) over weekly, monthly, and quarterly intervals, with a total of 496 price collection instances across all subgroups."
+            },
+            {
+              "title": "Survey Period ended Percentage of Respondents",
+              "start_index": 42,
+              "end_index": 42,
+              "nodes": [
+                {
+                  "title": "General Estimate SE Estimate SE Estimate SE Estimate SE Estimate SE Estimate SE Estimate SE Estimate SE",
+                  "start_index": 42,
+                  "end_index": 42,
+                  "nodes": [
+                    {
+                      "title": "Price increases",
+                      "start_index": 42,
+                      "end_index": 42,
+                      "nodes": [
+                        {
+                          "title": "At more than current rate",
+                          "start_index": 42,
+                          "end_index": 42,
+                          "node_id": "0037",
+                          "summary": "The partial document presents survey data on public perceptions of price changes across three major economic sectors\u2014General (including food), Non-Food and Services, and Real Estate (Housing)\u2014over multiple time periods from mid-2021 to mid-2023. Each period corresponds to specific lunar months (e.g., Asar, Chait, Push, Asoj, Magh) and includes estimates of the percentage of respondents who believe prices will increase, remain unchanged, or decline. The data is further broken down by the perceived magnitude of price increases: \u201cmore than current rate,\u201d \u201csimilar to current rate,\u201d and \u201cless than current rate.\u201d For each category, the document provides an estimate, standard error (SE), and sometimes a general estimate. The data suggests varying trends in consumer expectations across sectors and time, with notable fluctuations in confidence levels and percentage estimates."
+                        },
+                        {
+                          "title": "At similar to current rate",
+                          "start_index": 42,
+                          "end_index": 42,
+                          "node_id": "0038",
+                          "summary": "The partial document presents survey data on public perceptions of price changes across three major economic sectors\u2014General Goods, Non-Food and Services, and Real Estate (Housing)\u2014over multiple time periods from mid-2021 to mid-2023. For each sector, it reports the percentage of respondents who believe prices are increasing, staying the same, or declining, further broken down by the perceived rate of increase (more than current, similar to current, less than current). Each percentage estimate is accompanied by a standard error (SE). The data appears to track shifts in consumer sentiment over time, with notable variations in responses across sectors and timeframes."
+                        },
+                        {
+                          "title": "At less than current rate",
+                          "start_index": 42,
+                          "end_index": 42,
+                          "node_id": "0039",
+                          "summary": "The partial document presents survey data on public perceptions of price changes across three major economic sectors\u2014General (including food), Non-Food and Services, and Real Estate (Housing)\u2014over multiple time periods from mid-2021 to mid-2023. For each sector, it reports the percentage of respondents who believe prices are increasing, staying the same, or declining, further broken down by the perceived rate of increase (more than, similar to, or less than current rates). Each percentage estimate is accompanied by a standard error (SE). The data appears to track shifts in consumer sentiment over time, with notable variations in responses across sectors and timeframes."
+                        }
+                      ],
+                      "node_id": "0036",
+                      "summary": "The partial document presents survey data on public perceptions of price changes across three major economic sectors\u2014General (including food), Non-Food and Services, and Real Estate (Housing)\u2014over multiple time periods from mid-2021 to mid-2023. Each period corresponds to specific lunar months (e.g., Asar, Chait, Push, Asoj, Magh) and includes estimates of the percentage of respondents who believe prices will increase, remain unchanged, or decline. The data is further broken down by the perceived magnitude of price increases: \u201cat more than current rate,\u201d \u201cat similar to current rate,\u201d and \u201cat less than current rate.\u201d Each estimate is accompanied by a standard error (SE). The data suggests varying trends in consumer expectations across sectors and time, with notable fluctuations in confidence levels and magnitude of expected price changes."
+                    },
+                    {
+                      "title": "No changes in prices",
+                      "start_index": 42,
+                      "end_index": 42,
+                      "node_id": "0040",
+                      "summary": "The partial document presents survey data on public perceptions of price changes across three major economic sectors\u2014General (including food), Non-Food and Services, and Real Estate (Housing)\u2014over multiple time periods from mid-2021 to mid-2023. Each period corresponds to specific Nepali months (e.g., Asar, Chait, Push, etc.) and includes estimates of the percentage of respondents who believe prices will increase, remain unchanged, or decline, broken down by the rate of increase (more than current, similar to current, less than current). The data also includes standard errors (SE) for each estimate. The survey tracks trends in consumer expectations regarding inflation and economic conditions across different sectors and timeframes."
+                    },
+                    {
+                      "title": "Decline in prices",
+                      "start_index": 42,
+                      "end_index": 42,
+                      "node_id": "0041",
+                      "summary": "The partial document presents survey data on public perceptions of price changes across three major economic sectors\u2014General (including food), Non-Food and Services, and Real Estate (Housing)\u2014over multiple time periods from mid-2021 to mid-2023. Each period corresponds to specific Nepali months (e.g., Asar, Chait, Push) and includes estimates of the percentage of respondents who believe prices will increase, remain unchanged, or decline. The data is further broken down by the perceived magnitude of price increases: \u201cat more than current rate,\u201d \u201cat similar to current rate,\u201d and \u201cat less than current rate.\u201d Each estimate is accompanied by a standard error (SE). The data suggests varying trends in inflation expectations across sectors and time, with notable fluctuations in responses, particularly in the housing sector, which shows higher volatility and higher percentages of respondents expecting price increases."
+                    }
+                  ],
+                  "node_id": "0035",
+                  "summary": "The partial document presents survey data on public perceptions of price changes across three major economic sectors\u2014General (including food), Non-Food and Services, and Real Estate (Housing)\u2014over multiple time periods from mid-2021 to mid-2023. Each period corresponds to specific Nepali months (e.g., Asar, Chait, Push) and includes estimates of the percentage of respondents who believe prices will increase, remain unchanged, or decline, broken down by the magnitude of increase (more than, similar to, or less than current rates). The data also includes standard errors (SE) for each estimate. The survey tracks trends in consumer expectations regarding inflation and economic conditions across different sectors over time."
+                },
+                {
+                  "title": "Non-Food and Services",
+                  "start_index": 42,
+                  "end_index": 42,
+                  "nodes": [
+                    {
+                      "title": "Price increases",
+                      "start_index": 42,
+                      "end_index": 42,
+                      "nodes": [
+                        {
+                          "title": "At more than current rate",
+                          "start_index": 42,
+                          "end_index": 42,
+                          "node_id": "0044",
+                          "summary": "The partial document presents survey data on public perceptions of price changes across three major economic sectors\u2014General (including food and beverages), Non-Food and Services, and Real Estate (Housing)\u2014over multiple survey periods from mid-2021 to mid-2023. Each survey period corresponds to specific months in different years, with associated estimates and standard errors (SE) for the percentage of respondents who reported price increases, no changes, or declines. The data is further broken down by the perceived magnitude of price changes: \u201cat more than current rate,\u201d \u201cat similar to current rate,\u201d and \u201cat less than current rate.\u201d The document appears to track evolving public sentiment regarding inflation and pricing trends over time."
+                        },
+                        {
+                          "title": "At similar to current rate",
+                          "start_index": 42,
+                          "end_index": 42,
+                          "node_id": "0045",
+                          "summary": "The partial document presents survey data on public perceptions of price changes across three major economic sectors\u2014General Goods, Non-Food and Services, and Real Estate (Housing)\u2014over multiple time periods from mid-2021 to mid-2023. Each period corresponds to specific lunar months (e.g., Asar, Chait, Push, etc.) and includes estimates of the percentage of respondents who believe prices will increase, remain unchanged, or decline. The data is further broken down by the perceived magnitude of price increases: \u201cat more than current rate,\u201d \u201cat similar to current rate,\u201d and \u201cat less than current rate.\u201d Each estimate is accompanied by a standard error (SE). The document appears to track shifting public sentiment regarding inflation and economic conditions over time."
+                        },
+                        {
+                          "title": "At less than current rate",
+                          "start_index": 42,
+                          "end_index": 42,
+                          "node_id": "0046",
+                          "summary": "The partial document presents survey data on public perceptions of price changes across three major economic sectors\u2014General (including food), Non-Food and Services, and Real Estate (Housing)\u2014over multiple time periods from mid-2021 to mid-2023. Each period corresponds to specific lunar months (e.g., Asar, Chait, Push, Asoj, Magh) and includes estimates of the percentage of respondents who believe prices will increase, remain unchanged, or decline. The data is further broken down by the perceived magnitude of price increases: \u201cat more than current rate,\u201d \u201cat similar to current rate,\u201d and \u201cat less than current rate.\u201d Each estimate is accompanied by a standard error (SE). The data suggests varying trends in consumer expectations across sectors and time, with notable fluctuations in confidence levels and magnitude of expected price changes."
+                        }
+                      ],
+                      "node_id": "0043",
+                      "summary": "The partial document presents survey data on public perceptions of price changes across three major economic sectors\u2014General (including food), Non-Food and Services, and Real Estate (Housing)\u2014over multiple time periods from mid-2021 to mid-2023. Each period corresponds to specific lunar months (e.g., Asar, Chait, Push, Asoj, Magh) and includes estimates of the percentage of respondents who believe prices will increase, remain unchanged, or decline. The data is further broken down by the perceived magnitude of price increases: \u201cat more than current rate,\u201d \u201cat similar to current rate,\u201d and \u201cat less than current rate.\u201d Each estimate is accompanied by a standard error (SE). The data suggests varying trends in consumer expectations across sectors and time, with notable fluctuations in confidence levels and magnitude of expected price changes."
+                    },
+                    {
+                      "title": "No changes in prices",
+                      "start_index": 42,
+                      "end_index": 42,
+                      "node_id": "0047",
+                      "summary": "The partial document presents survey data on public perceptions of price changes across three major economic sectors\u2014General (including food), Non-Food and Services, and Real Estate (Housing)\u2014over multiple time periods from mid-2021 to mid-2023. Each period corresponds to specific lunar months (e.g., Asar, Chait, Push, Asoj, Magh) and includes estimates of the percentage of respondents who believe prices will increase, remain unchanged, or decline. The data is further broken down by the perceived magnitude of price increases: \u201cat more than current rate,\u201d \u201cat similar to current rate,\u201d and \u201cat less than current rate.\u201d Each estimate is accompanied by a standard error (SE). The data suggests varying trends in consumer expectations across sectors and time, with notable fluctuations in confidence levels and magnitude of expected price changes."
+                    },
+                    {
+                      "title": "Decline in prices",
+                      "start_index": 42,
+                      "end_index": 42,
+                      "node_id": "0048",
+                      "summary": "The partial document presents survey data on public perceptions of price changes across three major economic sectors\u2014General (including food), Non-Food and Services, and Real Estate (Housing)\u2014over multiple time periods from mid-2021 to mid-2023. Each period corresponds to specific Nepali months (e.g., Asar, Chait, Push) and includes estimates of the percentage of respondents who believe prices will increase, remain unchanged, or decline, broken down by the magnitude of change (more than current rate, similar to current rate, less than current rate). The data also includes standard errors (SE) for each estimate. The survey tracks trends in consumer expectations regarding inflation and economic conditions over time."
+                    }
+                  ],
+                  "node_id": "0042",
+                  "summary": "The partial document presents survey data on public perceptions of price changes across three major economic sectors\u2014General (including food), Non-Food and Services, and Real Estate (Housing)\u2014over multiple time periods from mid-2021 to mid-2023. Each period corresponds to specific Nepali months (e.g., Asar, Chait, Push) and includes estimates of the percentage of respondents who believe prices will increase, remain unchanged, or decline. The data is further broken down by the perceived magnitude of price increases: \u201cat more than current rate,\u201d \u201cat similar to current rate,\u201d and \u201cat less than current rate.\u201d Each estimate is accompanied by a standard error (SE). The data suggests varying trends in inflation expectations across sectors and time, with notable fluctuations in responses, particularly in the housing sector, where price increases are more frequently anticipated."
+                },
+                {
+                  "title": "Real Estate (Housing) prices",
+                  "start_index": 42,
+                  "end_index": 42,
+                  "nodes": [
+                    {
+                      "title": "Price increases",
+                      "start_index": 42,
+                      "end_index": 42,
+                      "nodes": [
+                        {
+                          "title": "At more than current rate",
+                          "start_index": 42,
+                          "end_index": 42,
+                          "node_id": "0051",
+                          "summary": "The partial document presents survey data on public perceptions of price changes across three major economic sectors\u2014General (including food), Non-Food and Services, and Real Estate (Housing)\u2014over multiple time periods from mid-2021 to mid-2023. Each period corresponds to specific lunar months (e.g., Asar, Chait, Push, Asoj, Magh) and includes estimates of the percentage of respondents who believe prices will increase, remain unchanged, or decline, broken down further by the perceived rate of change (more than current, similar to current, less than current). The data also includes standard errors (SE) for each estimate. The document highlights trends in inflation expectations, with notable variations across sectors and time periods, such as higher inflation expectations in the General category during mid-2023 compared to earlier periods."
+                        },
+                        {
+                          "title": "At similar to current rate",
+                          "start_index": 42,
+                          "end_index": 42,
+                          "node_id": "0052",
+                          "summary": "The partial document presents survey data on public perceptions of price changes across three major economic sectors\u2014General (including food), Non-Food and Services, and Real Estate (Housing)\u2014over multiple time periods from mid-2021 to mid-2023. Each period corresponds to specific lunar months (e.g., Asar, Chait, Push, Asoj, Magh) and includes estimates of the percentage of respondents who believe prices will increase, remain unchanged, or decline. The data is further broken down by the perceived magnitude of price increases: \u201cat more than current rate,\u201d \u201cat similar to current rate,\u201d and \u201cat less than current rate.\u201d Each estimate is accompanied by a standard error (SE). The data suggests varying trends in consumer expectations across sectors and time, with notable fluctuations in confidence levels and magnitude of expected price changes."
+                        },
+                        {
+                          "title": "At less than current rate",
+                          "start_index": 42,
+                          "end_index": 42,
+                          "node_id": "0053",
+                          "summary": "The partial document presents survey data on public perceptions of price changes across three major economic sectors\u2014General (including food), Non-Food and Services, and Real Estate (Housing)\u2014over multiple time periods from mid-2021 to mid-2023. For each sector, it reports the percentage of respondents who believe prices are increasing, staying the same, or declining, broken down further by the perceived rate of increase (more than current, similar to current, less than current). Each percentage estimate is accompanied by a standard error (SE). The data appears to track shifts in consumer sentiment over time, with notable variations in responses across sectors and timeframes."
+                        }
+                      ],
+                      "node_id": "0050",
+                      "summary": "The partial document presents survey data on public perceptions of price changes across three major economic sectors\u2014General (including food), Non-Food and Services, and Real Estate (Housing)\u2014over multiple time periods from mid-2021 to mid-2023. Each period corresponds to specific lunar months (e.g., Asar, Chait, Push, Asoj, Magh) and includes estimates of the percentage of respondents who believe prices will increase, remain unchanged, or decline, broken down by the magnitude of change (more than current rate, similar to current rate, less than current rate). The data also includes standard errors (SE) for each estimate. The survey tracks trends in consumer expectations regarding inflation and economic conditions across different sectors over time."
+                    },
+                    {
+                      "title": "No changes in prices",
+                      "start_index": 42,
+                      "end_index": 42,
+                      "node_id": "0054",
+                      "summary": "The partial document presents survey data on public perceptions of price changes across three major economic sectors\u2014General (including food), Non-Food and Services, and Real Estate (Housing)\u2014over multiple time periods from mid-2021 to mid-2023. Each period corresponds to specific lunar months (e.g., Asar, Chait, Push, Asoj, Magh) and includes estimates of the percentage of respondents who believe prices will increase, remain unchanged, or decline. The data is further broken down by the perceived magnitude of price increases: \u201cat more than current rate,\u201d \u201cat similar to current rate,\u201d and \u201cat less than current rate.\u201d Each estimate is accompanied by a standard error (SE). The document appears to track shifting public sentiment over time, with notable variations in responses across sectors and timeframes."
+                    },
+                    {
+                      "title": "Decline in prices",
+                      "start_index": 42,
+                      "end_index": 43,
+                      "node_id": "0055",
+                      "summary": "The partial document presents survey data on respondents\u2019 expectations regarding price changes for various categories\u2014General, Non-Food and Services, Real Estate (Housing), and Product-wise (including Food, Cereal grains, pulses, sugar, and spices)\u2014over a one-year horizon. The data is segmented by survey periods ending in different months and years (from mid-2021 to mid-2023), with each period showing the percentage of respondents who expect price increases, no changes, or declines. Price increases are further broken down by the degree of increase: more than current rate, similar to current rate, or less than current rate. Each estimate is accompanied by a standard error (SE). The data reveals trends such as high expectations for price increases in food and general goods, with varying degrees of confidence across time periods."
+                    }
+                  ],
+                  "node_id": "0049",
+                  "summary": "The partial document presents survey data on public perceptions of price changes across three major economic sectors\u2014General (including food), Non-Food and Services, and Real Estate (Housing)\u2014over multiple time periods from mid-2021 to mid-2023. For each sector, it reports the percentage of respondents who believe prices are increasing, staying the same, or declining, broken down further by the perceived rate of increase (more than current, similar to current, less than current). Each percentage estimate is accompanied by a standard error (SE). The data appears to track shifts in consumer sentiment over time, with notable variations in responses across sectors and timeframes."
+                }
+              ],
+              "node_id": "0034",
+              "summary": "The partial document presents survey data on public perceptions of price changes across three major economic sectors\u2014General Goods, Non-Food and Services, and Real Estate (Housing)\u2014over multiple time periods from mid-2021 to mid-2023. Each period corresponds to specific lunar months (e.g., Asar, Chait, Push, etc.) and includes estimates of the percentage of respondents who believe prices will increase, remain unchanged, or decline, broken down further by the perceived magnitude of change (more than current rate, similar to current rate, less than current rate). The data also includes standard errors (SE) for each estimate. The survey tracks trends in consumer expectations regarding inflation and economic conditions across different time horizons."
+            },
+            {
+              "title": "Annex 8: Product -wise Expectations of Prices for One year ahead",
+              "start_index": 43,
+              "end_index": 43,
+              "nodes": [
+                {
+                  "title": "General Estimate SE Estimate SE Estimate SE Estimate SE Estimate SE Estimate SE Estimate SE Estimate SE",
+                  "start_index": 43,
+                  "end_index": 43,
+                  "nodes": [
+                    {
+                      "title": "Price increases",
+                      "start_index": 43,
+                      "end_index": 43,
+                      "nodes": [
+                        {
+                          "title": "At more than current rate",
+                          "start_index": 43,
+                          "end_index": 43,
+                          "node_id": "0059",
+                          "summary": "The partial document presents Annex 8, which outlines product-wise price expectations for one year ahead, based on survey data from various months between mid-2021 and mid-2023. It categorizes respondents\u2019 expectations into three main price movement scenarios: price increases (further broken down into increases at more than, similar to, or less than current rates), no price changes, and price declines. The data is presented as percentages of respondents for each scenario, along with standard errors (SE). The document covers three broad product categories: \u201cGeneral Estimate\u201d (covering all products), \u201cFood Product,\u201d and \u201cCereal grains, pulses, sugar and Spices.\u201d Each category includes detailed breakdowns of expected price movements, with consistent formatting across time periods, allowing for comparison of market sentiment over time."
+                        },
+                        {
+                          "title": "At similar to current rate",
+                          "start_index": 43,
+                          "end_index": 43,
+                          "node_id": "0060",
+                          "summary": "The partial document presents Annex 8, which outlines product-wise expectations of prices for one year ahead, based on survey data from various months between mid-2021 and mid-2023. It categorizes price expectations into three main groups: price increases (further broken down into increases at more than, similar to, and less than current rates), no changes in prices, and declines in prices. The data includes percentage estimates of respondents\u2019 expectations for each category, along with standard errors (SE). The document covers three major product categories: General Estimate (overall price expectations), Food Product, and Cereal grains, pulses, sugar and Spices. Each category provides detailed breakdowns of price movement expectations across multiple survey periods, offering insights into anticipated inflation or deflation trends for each product group over time."
+                        },
+                        {
+                          "title": "At less than current rate",
+                          "start_index": 43,
+                          "end_index": 43,
+                          "node_id": "0061",
+                          "summary": "The partial document presents Annex 8, which outlines product-wise price expectations for one year ahead, based on survey data from various months between mid-2021 and mid-2023. It categorizes respondents\u2019 expectations into three main price movement scenarios: price increases (further broken down into increases at more than, similar to, or less than current rates), no price changes, and price declines. The data is presented as percentages of respondents for each scenario, along with standard errors (SE). The document covers three broad product categories: \u201cGeneral Estimate\u201d (covering all products), \u201cFood Product,\u201d and \u201cCereal grains, pulses, sugar and Spices.\u201d Each category includes detailed breakdowns of expected price movements, with consistent formatting across time periods, allowing for comparison of market sentiment over time."
+                        }
+                      ],
+                      "node_id": "0058",
+                      "summary": "The partial document presents Annex 8, which outlines product-wise price expectations for one year ahead, based on survey data from multiple time periods spanning mid-2021 to mid-2023. It categorizes respondents\u2019 expectations into three main price movement scenarios: price increases (further broken down into increases at more than, similar to, or less than current rates), no price changes, and price declines. The data is presented for three product categories: \u201cGeneral Estimate\u201d (covering all products), \u201cFood Product,\u201d and \u201cCereal grains, pulses, sugar and Spices.\u201d For each category and time period, the document provides the percentage of respondents expecting each price scenario, along with standard error (SE) estimates. The data reflects trends and variations in market expectations across different product types and time horizons."
+                    },
+                    {
+                      "title": "No changes in prices",
+                      "start_index": 43,
+                      "end_index": 43,
+                      "node_id": "0062",
+                      "summary": "The partial document presents Annex 8, which outlines product-wise price expectations for one year ahead, based on survey data from various months between mid-2021 and mid-2023. It categorizes respondents\u2019 expectations into three main price movement scenarios: price increases (further broken down into increases at more than, similar to, or less than current rates), no changes in prices, and price declines. The data is presented for three product categories: General Estimate (covering all products), Food Products, and Cereal grains, pulses, sugar and Spices. For each category and time period, the document provides the percentage of respondents expecting each price scenario, along with the standard error (SE) of the estimates. The data suggests a general trend of anticipated price increases across most product categories, with varying degrees of confidence (as indicated by SE values)."
+                    },
+                    {
+                      "title": "Decline in prices",
+                      "start_index": 43,
+                      "end_index": 43,
+                      "node_id": "0063",
+                      "summary": "The partial document presents Annex 8, which outlines product-wise price expectations for one year ahead, based on survey data from multiple time periods spanning mid-2021 to mid-2023. It categorizes respondents\u2019 expectations into three main price movement scenarios: price increases (further broken down into increases at more than, similar to, or less than current rates), no price changes, and price declines. The data is presented for three product categories: \u201cGeneral Estimate\u201d (covering all products), \u201cFood Product,\u201d and \u201cCereal grains, pulses, sugar and Spices.\u201d For each category and time period, the document provides the percentage of respondents expecting each price scenario, along with the standard error (SE) of the estimates. The data reflects trends and variations in market expectations across different product types and time horizons."
+                    }
+                  ],
+                  "node_id": "0057",
+                  "summary": "The partial document presents Annex 8, which outlines product-wise price expectations for one year ahead, based on survey data from various months between mid-2021 and mid-2023. It categorizes respondents\u2019 expectations into three main price movement scenarios: price increases (further broken down into increases at more than, similar to, or less than current rates), no changes in prices, and declines in prices. The data includes percentage estimates of respondents for each category, along with standard error (SE) values. The document further segments expectations by product categories: general products, food products, and cereal grains, pulses, sugar, and spices. The data reflects trends and variations in price expectations across different time periods, offering insights into market sentiment and potential inflationary or deflationary pressures in the respective product categories."
+                },
+                {
+                  "title": "Food Product",
+                  "start_index": 43,
+                  "end_index": 43,
+                  "nodes": [
+                    {
+                      "title": "Price increases",
+                      "start_index": 43,
+                      "end_index": 43,
+                      "nodes": [
+                        {
+                          "title": "At more than current rate",
+                          "start_index": 43,
+                          "end_index": 43,
+                          "node_id": "0066",
+                          "summary": "The partial document presents Annex 8, which outlines product-wise price expectations for one year ahead, based on survey data from multiple time periods spanning mid-2021 to mid-2023. It categorizes respondents\u2019 expectations into three main price movement scenarios: price increases (further broken down into increases at more than, similar to, or less than current rates), no price changes, and price declines. The data is presented for general products, food products, and specific categories including cereal grains, pulses, sugar, and spices. For each category and time period, the document includes the percentage of respondents expecting each scenario, along with standard error (SE) estimates. The data suggests a general trend of anticipated price increases across most product categories, with varying degrees of confidence (as indicated by SE values)."
+                        },
+                        {
+                          "title": "At similar to current rate",
+                          "start_index": 43,
+                          "end_index": 43,
+                          "node_id": "0067",
+                          "summary": "The partial document presents Annex 8, which outlines product-wise price expectations for one year ahead, based on survey data from various months between mid-2021 and mid-2023. It categorizes respondents\u2019 expectations into three main price movement scenarios: price increases (further broken down into increases at more than, similar to, or less than current rates), no changes in prices, and declines in prices. The data includes percentage estimates of respondents for each category, along with standard error (SE) values. The document further segments expectations by product categories: general products, food products, and cereal grains, pulses, sugar, and spices. The data reflects trends and variations in price expectations across different time periods, offering insights into market sentiment and potential inflationary or deflationary pressures in the respective product categories."
+                        },
+                        {
+                          "title": "At less than current rate",
+                          "start_index": 43,
+                          "end_index": 43,
+                          "node_id": "0068",
+                          "summary": "The partial document presents Annex 8, which outlines product-wise price expectations for one year ahead, based on survey data from multiple time periods spanning mid-2021 to mid-2023. It categorizes respondents\u2019 expectations into three main price movement scenarios: price increases (further broken down into increases at more than, similar to, or less than current rates), no price changes, and price declines. The data is presented for three product categories: \u201cGeneral Estimate\u201d (covering all products), \u201cFood Product,\u201d and \u201cCereal grains, pulses, sugar and Spices.\u201d For each category and time period, the document provides the percentage of respondents expecting each price scenario, along with standard error (SE) estimates. The data suggests a general trend of anticipated price increases across all product categories, with varying degrees of confidence (as indicated by SE values)."
+                        }
+                      ],
+                      "node_id": "0065",
+                      "summary": "The partial document presents Annex 8, which outlines product-wise price expectations for one year ahead, based on survey data from multiple time periods spanning mid-2021 to mid-2023. It categorizes respondents\u2019 expectations into three main price movement scenarios: price increases (further broken down into increases at more than, similar to, or less than current rates), no price changes, and price declines. The data is presented for three product categories: \u201cGeneral Estimate\u201d (covering all products), \u201cFood Product,\u201d and \u201cCereal grains, pulses, sugar and Spices.\u201d For each category and time period, the document provides the percentage of respondents expecting each price scenario, along with the standard error (SE) of the estimate. The data reflects trends and variations in market expectations across different product types and time horizons."
+                    },
+                    {
+                      "title": "No changes in prices",
+                      "start_index": 43,
+                      "end_index": 43,
+                      "node_id": "0069",
+                      "summary": "The partial document presents Annex 8, which outlines product-wise price expectations for one year ahead, based on survey data from multiple time periods spanning mid-2021 to mid-2023. It categorizes respondents\u2019 expectations into three main price movement scenarios: price increases (further broken down into increases at more than, similar to, or less than current rates), no price changes, and price declines. The data is presented for three product categories: \u201cGeneral Estimate\u201d (covering all products), \u201cFood Product,\u201d and \u201cCereal grains, pulses, sugar and Spices.\u201d For each category and time period, the document provides the percentage of respondents expecting each price scenario, along with the standard error (SE) of the estimate. The data reflects trends and variations in market expectations across different product types and time horizons."
+                    },
+                    {
+                      "title": "Decline in prices",
+                      "start_index": 43,
+                      "end_index": 43,
+                      "node_id": "0070",
+                      "summary": "The partial document presents Annex 8, which outlines product-wise price expectations for one year ahead, based on survey data from various months between mid-2021 and mid-2023. It categorizes respondents\u2019 expectations into three main price movement scenarios: price increases (further broken down into increases at more than, similar to, or less than current rates), no price changes, and price declines. The data is presented as percentages of respondents for each scenario, along with standard errors (SE). The document covers three broad product categories: \u201cGeneral Estimate\u201d (likely encompassing all goods), \u201cFood Product,\u201d and \u201cCereal grains, pulses, sugar and Spices.\u201d Each category includes detailed breakdowns of expected price movements, with consistent formatting across time periods, allowing for comparison of market sentiment over time."
+                    }
+                  ],
+                  "node_id": "0064",
+                  "summary": "The partial document presents Annex 8, which outlines product-wise price expectations for one year ahead, based on survey data from multiple time periods spanning mid-2021 to mid-2023. It categorizes respondents\u2019 expectations into three main price movement scenarios: price increases (further broken down into increases at more than, similar to, or less than current rates), no changes in prices, and price declines. The data is segmented by product categories: general estimates, food products, and cereal grains, pulses, sugar, and spices. For each category and time period, the document provides the percentage of respondents expecting each price scenario, along with standard error (SE) estimates. The data reflects trends and variations in market expectations across different product types and time horizons."
+                },
+                {
+                  "title": "Cereal grains, pulses, sugar and Spices",
+                  "start_index": 43,
+                  "end_index": 43,
+                  "nodes": [
+                    {
+                      "title": "Price increases",
+                      "start_index": 43,
+                      "end_index": 43,
+                      "nodes": [
+                        {
+                          "title": "At more than current rate",
+                          "start_index": 43,
+                          "end_index": 43,
+                          "node_id": "0073",
+                          "summary": "The partial document presents Annex 8, which outlines product-wise price expectations for one year ahead, based on survey data from multiple time periods spanning mid-2021 to mid-2023. It categorizes respondents\u2019 expectations into three main price movement scenarios: price increases (further broken down into increases at more than, similar to, or less than current rates), no price changes, and price declines. The data is presented for three product categories: General Estimate (covering all products), Food Products, and Cereal grains, pulses, sugar, and spices. For each category and time period, the document provides the percentage of respondents expecting each price scenario, along with the standard error (SE) of the estimate. The data suggests a general trend of anticipated price increases across most product categories, with varying degrees of confidence (as indicated by SE values)."
+                        },
+                        {
+                          "title": "At similar to current rate",
+                          "start_index": 43,
+                          "end_index": 43,
+                          "node_id": "0074",
+                          "summary": "The partial document presents Annex 8, which outlines product-wise price expectations for one year ahead, based on survey data from multiple time periods spanning mid-2021 to mid-2023. It categorizes respondents\u2019 expectations into three main price movement scenarios: price increases (further broken down into increases at more than, similar to, or less than current rates), no price changes, and price declines. The data is presented for general products, food products, and specific categories including cereal grains, pulses, sugar, and spices. For each category and time period, the document includes the percentage of respondents expecting each scenario, along with standard error (SE) estimates. The data suggests a general trend of anticipated price increases across most product categories, with varying degrees of confidence (as indicated by SE values)."
+                        },
+                        {
+                          "title": "At less than current rate",
+                          "start_index": 43,
+                          "end_index": 43,
+                          "node_id": "0075",
+                          "summary": "The partial document presents Annex 8, which outlines product-wise price expectations for one year ahead, based on survey data from multiple time periods spanning mid-2021 to mid-2023. It categorizes respondents\u2019 expectations into three main price movement scenarios: price increases (further broken down into increases at more than, similar to, or less than current rates), no price changes, and price declines. The data is presented for general products, food products, and specific categories including cereal grains, pulses, sugar, and spices. For each category and time period, the document includes the percentage of respondents expecting each scenario, along with standard error (SE) estimates. The data suggests a general trend of anticipated price increases across most product categories, with varying degrees of confidence (as indicated by SE values)."
+                        }
+                      ],
+                      "node_id": "0072",
+                      "summary": "The partial document presents Annex 8, which outlines product-wise price expectations for one year ahead, based on survey data from various months between mid-2021 and mid-2023. It categorizes respondents\u2019 expectations into three main price movement scenarios: price increases (further broken down into increases at more than, similar to, or less than current rates), no changes in prices, and price declines. The data is presented as percentages of respondents for each scenario, along with standard errors (SE). The document covers three broad product categories: \u201cGeneral Estimate\u201d (likely encompassing all goods), \u201cFood Product,\u201d and \u201cCereal grains, pulses, sugar and Spices.\u201d Each category includes detailed breakdowns of expected price movements, with consistent formatting across time periods, allowing for comparison of market sentiment over time."
+                    },
+                    {
+                      "title": "No changes in prices",
+                      "start_index": 43,
+                      "end_index": 43,
+                      "node_id": "0076",
+                      "summary": "The partial document presents Annex 8, which outlines product-wise price expectations for one year ahead, based on survey data from various months between mid-2021 and mid-2023. It categorizes respondents\u2019 expectations into three main price movement scenarios: price increases (further broken down into increases at more than, similar to, or less than current rates), no changes in prices, and price declines. The data is presented as percentages of respondents for each scenario, along with standard errors (SE). The document covers three major product categories: General Estimate (overall prices), Food Products, and Cereal grains, pulses, sugar, and spices. Each category includes detailed breakdowns of expected price movements, offering insights into market sentiment and anticipated inflationary or deflationary trends across different product segments over time."
+                    },
+                    {
+                      "title": "Decline in prices",
+                      "start_index": 43,
+                      "end_index": 44,
+                      "node_id": "0077",
+                      "summary": "The partial document presents Annex 8, which outlines product-wise price expectations for one year ahead, based on survey data collected across multiple time periods (from mid-February 2021 to mid-July 2023). It categorizes expectations into three main price movement scenarios: price increases (further broken down into increases at more than, similar to, or less than current rates), no price changes, and price declines. The data is segmented by product categories including general goods, food products, cereal grains, pulses, sugar and spices, vegetables and fruits, fish, meat, milk, ghee and oil, and drinks and tobacco. For each category and time period, the document provides the percentage of respondents who expect each price scenario, along with standard error estimates. The data reflects trends and shifts in market expectations over time, offering insights into anticipated inflation or deflation across different food and non-food product groups."
+                    }
+                  ],
+                  "node_id": "0071",
+                  "summary": "The partial document presents Annex 8, which outlines product-wise price expectations for one year ahead, based on survey data from multiple time periods spanning mid-2021 to mid-2023. It categorizes respondents\u2019 expectations into three main price movement scenarios: price increases (further broken down into increases at more than, similar to, or less than current rates), no price changes, and price declines. The data is presented for general products, food products, and specific categories including cereal grains, pulses, sugar, and spices. For each category and time period, the document includes the percentage of respondents expecting each scenario, along with standard error (SE) estimates. The data suggests a general trend of anticipated price increases across most product categories, with varying degrees of confidence (as indicated by SE values)."
+                }
+              ],
+              "node_id": "0056",
+              "summary": "The partial document presents Annex 8, which outlines product-wise price expectations for one year ahead, based on survey data from various months between mid-2021 and mid-2023. It categorizes respondents\u2019 expectations into three main price movement scenarios: price increases (further broken down into increases at more than, similar to, or less than current rates), no changes in prices, and price declines. The data is presented for three product categories: General Estimate (covering all products), Food Products, and Cereal grains, pulses, sugar and Spices. For each category and time period, the document provides the percentage of respondents expecting each price scenario, along with the standard error (SE) of the estimates. The data suggests a general trend of anticipated price increases across most product categories, with varying degrees of confidence (as indicated by SE values)."
+            },
+            {
+              "title": "Vegetables and Fruits",
+              "start_index": 44,
+              "end_index": 44,
+              "nodes": [
+                {
+                  "title": "Price increases",
+                  "start_index": 44,
+                  "end_index": 44,
+                  "nodes": [
+                    {
+                      "title": "At more than current rate",
+                      "start_index": 44,
+                      "end_index": 44,
+                      "node_id": "0080",
+                      "summary": "The partial document presents survey data on price changes for various food and beverage categories\u2014Vegetables and Fruits, Fish, Meat, Milk, Ghee and Oil, Drinks and Tobacco, and Hotel and Restaurant\u2014across multiple survey periods from mid-2021 to mid-2023. For each category, it reports the percentage of respondents who observed price increases (further broken down by the degree of increase: more than current, similar to current, or less than current), no changes in prices, or declines in prices. Each percentage is accompanied by a standard error (SE) estimate. The data appears to track consumer perceptions or market trends over time, with specific focus on how price movements vary across different product groups and timeframes."
+                    },
+                    {
+                      "title": "At similar to current rate",
+                      "start_index": 44,
+                      "end_index": 44,
+                      "node_id": "0081",
+                      "summary": "The partial document presents survey data on price changes for various food and beverage categories\u2014Vegetables and Fruits, Fish, Meat, Milk, Ghee and Oil, Drinks and Tobacco, and Hotel and Restaurant\u2014across multiple survey periods from mid-2021 to mid-2023. For each period, it reports the percentage of respondents who observed price increases (categorized by intensity: more than current, similar to current, less than current), no changes, or declines in prices, along with their respective standard errors. The data appears to track consumer perceptions or market trends over time, with notable fluctuations in reported price changes across categories and survey periods."
+                    },
+                    {
+                      "title": "At less than current rate",
+                      "start_index": 44,
+                      "end_index": 44,
+                      "node_id": "0082",
+                      "summary": "The partial document presents survey data on price changes for various food and beverage categories\u2014Vegetables and Fruits, Fish, Meat, Milk, Ghee and Oil, Drinks and Tobacco, and Hotel and Restaurant\u2014across multiple survey periods from mid-2021 to mid-2023. For each period, it reports the percentage of respondents who observed price increases (categorized by intensity: more than current, similar to current, less than current), no changes, or declines in prices, along with their respective standard errors. The data appears to track consumer perceptions or market trends over time, with notable fluctuations in reported price changes across categories and survey periods."
+                    }
+                  ],
+                  "node_id": "0079",
+                  "summary": "The partial document presents survey data on price changes for various food and beverage categories\u2014Vegetables and Fruits, Fish, Meat, Milk, Ghee and Oil, Drinks and Tobacco, and Hotel and Restaurant\u2014across multiple survey periods from mid-2021 to mid-2023. For each category, it reports the percentage of respondents who observed price increases (broken down by the degree of increase: more than current, similar to current, or less than current), no changes, or declines in prices. Each percentage is accompanied by a standard error (SE) estimate. The data appears to track consumer perceptions or reported price trends over time, likely for inflation or cost-of-living analysis. The document is structured with survey periods aligned to specific months and years, and includes a column for the general estimate and SE for each data point."
+                },
+                {
+                  "title": "No changes in prices",
+                  "start_index": 44,
+                  "end_index": 44,
+                  "node_id": "0083",
+                  "summary": "The partial document presents survey data on price changes for various food and beverage categories\u2014Vegetables and Fruits, Fish, Meat, Milk, Ghee and Oil, Drinks and Tobacco, and Hotel and Restaurant\u2014across multiple survey periods from mid-2021 to mid-2023. For each period, it reports the percentage of respondents who observed price increases (categorized by intensity: more than current, similar to current, less than current), no changes, or declines in prices, along with their respective standard errors. The data appears to track consumer perceptions or market trends over time, with notable fluctuations in reported price changes across categories and survey periods."
+                },
+                {
+                  "title": "Decline in prices",
+                  "start_index": 44,
+                  "end_index": 44,
+                  "node_id": "0084",
+                  "summary": "The partial document presents survey data on price changes for various food and beverage categories\u2014Vegetables and Fruits, Fish, Meat, Milk, Ghee and Oil, Drinks and Tobacco, and Hotel and Restaurant\u2014across multiple survey periods from mid-2021 to mid-2023. For each category, it reports the percentage of respondents who observed price increases (at varying rates: more than current, similar to current, less than current), no changes, or declines in prices. Each percentage is accompanied by a standard error (SE) estimate. The data appears to track consumer perceptions or reported price trends over time, likely for inflation or cost-of-living analysis. The document is structured with survey periods aligned to specific months and years, and includes a column for the general estimate and SE for each data point."
+                }
+              ],
+              "node_id": "0078",
+              "summary": "The partial document presents survey data on price changes for various food and beverage categories\u2014Vegetables and Fruits, Fish, Meat, Milk, Ghee and Oil, Drinks and Tobacco, and Hotel and Restaurant\u2014across multiple survey periods from mid-2021 to mid-2023. For each category, it reports the percentage of respondents who observed price increases (further broken down by the degree of increase: more than current, similar to current, or less than current), no changes in prices, or declines in prices. Each percentage is accompanied by a standard error (SE) estimate. The data appears to track consumer perceptions or market trends over time, with specific focus on how price movements vary across different product groups and timeframes."
+            },
+            {
+              "title": "Fish, Meat, Milk, Ghee and Oil",
+              "start_index": 44,
+              "end_index": 44,
+              "nodes": [
+                {
+                  "title": "Price increases",
+                  "start_index": 44,
+                  "end_index": 44,
+                  "nodes": [
+                    {
+                      "title": "At more than current rate",
+                      "start_index": 44,
+                      "end_index": 44,
+                      "node_id": "0087",
+                      "summary": "The partial document presents survey data on price changes for various food and beverage categories\u2014Vegetables and Fruits, Fish, Meat, Milk, Ghee and Oil, Drinks and Tobacco, and Hotel and Restaurant\u2014across multiple survey periods from mid-2021 to mid-2023. For each category, it reports the percentage of respondents who observed price increases (at varying rates: more than current, similar to current, less than current), no changes, or declines in prices. Each percentage is accompanied by a standard error (SE) estimate. The data appears to track consumer perceptions or market trends over time, with specific focus on inflationary pressures and price volatility across different product groups."
+                    },
+                    {
+                      "title": "At similar to current rate",
+                      "start_index": 44,
+                      "end_index": 44,
+                      "node_id": "0088",
+                      "summary": "The partial document presents survey data on price changes for various food and beverage categories\u2014Vegetables and Fruits, Fish, Meat, Milk, Ghee and Oil, Drinks and Tobacco, and Hotel and Restaurant\u2014across multiple survey periods from mid-2021 to mid-2023. For each category, it reports the percentage of respondents who observed price increases (at varying rates: more than, similar to, or less than current rates), no changes, or declines in prices. Each percentage is accompanied by a standard error (SE) estimate. The data appears to track consumer perceptions or reported price trends over time, likely for inflation or cost-of-living analysis. The document is structured by survey period, with corresponding mid-year dates in 2021\u20132023."
+                    },
+                    {
+                      "title": "At less than current rate",
+                      "start_index": 44,
+                      "end_index": 44,
+                      "node_id": "0089",
+                      "summary": "The partial document presents survey data on price changes for various food and beverage categories\u2014Vegetables and Fruits, Fish, Meat, Milk, Ghee and Oil, Drinks and Tobacco, and Hotel and Restaurant\u2014across multiple survey periods from mid-2021 to mid-2023. For each period, it reports the percentage of respondents who observed price increases (categorized by intensity: more than current, similar to current, less than current), no changes, or declines in prices, along with their respective standard errors. The data appears to track consumer perceptions or market trends over time, with notable fluctuations in reported price changes across categories and survey periods."
+                    }
+                  ],
+                  "node_id": "0086",
+                  "summary": "The partial document presents survey data on price changes for various food and beverage categories\u2014Vegetables and Fruits, Fish, Meat, Milk, Ghee and Oil, Drinks and Tobacco, and Hotel and Restaurant\u2014across multiple survey periods from mid-2021 to mid-2023. For each category, it reports the percentage of respondents who observed price increases (at varying rates: more than, similar to, or less than current rates), no changes, or declines in prices. Each percentage is accompanied by a standard error (SE) estimate. The data appears to track consumer perceptions or reported price trends over time, likely for inflation or economic analysis purposes. The final section for \u201cHotel and Restaurant\u201d is incomplete or blank."
+                },
+                {
+                  "title": "No changes in prices",
+                  "start_index": 44,
+                  "end_index": 44,
+                  "node_id": "0090",
+                  "summary": "The partial document presents survey data on price changes for various food and beverage categories\u2014Vegetables and Fruits, Fish, Meat, Milk, Ghee and Oil, Drinks and Tobacco, and Hotel and Restaurant\u2014across multiple survey periods from mid-2021 to mid-2023. For each period, it reports the percentage of respondents who observed price increases (categorized by intensity: more than current, similar to current, less than current), no changes, or declines in prices, along with their respective standard errors. The data appears to track consumer perceptions or market trends over time, with notable fluctuations in reported price changes across categories and survey periods."
+                },
+                {
+                  "title": "Decline in prices",
+                  "start_index": 44,
+                  "end_index": 44,
+                  "node_id": "0091",
+                  "summary": "The partial document presents survey data on price changes for various food and beverage categories\u2014Vegetables and Fruits, Fish, Meat, Milk, Ghee and Oil, Drinks and Tobacco, and Hotel and Restaurant\u2014across multiple survey periods from mid-2021 to mid-2023. For each category, it reports the percentage of respondents who observed price increases (broken down by the degree of increase: more than current, similar to current, or less than current), no changes, or declines in prices. Each percentage is accompanied by a standard error (SE) estimate. The data appears to track consumer perceptions or reported price trends over time, likely for inflation or cost-of-living analysis. The document is structured with survey periods aligned to specific months and years, and includes a column for the general estimate and SE for each data point."
+                }
+              ],
+              "node_id": "0085",
+              "summary": "The partial document presents survey data on price changes for various food and beverage categories\u2014Vegetables and Fruits, Fish, Meat, Milk, Ghee and Oil, Drinks and Tobacco, and Hotel and Restaurant\u2014across multiple survey periods from mid-2021 to mid-2023. For each period, it reports the percentage of respondents who observed price increases (categorized by intensity: more than current, similar to current, less than current), no changes, or declines in prices, along with their respective standard errors. The data appears to track consumer perceptions or market trends over time, with notable fluctuations in reported price changes across categories and survey periods."
+            },
+            {
+              "title": "Drinks and Tobacco",
+              "start_index": 44,
+              "end_index": 44,
+              "nodes": [
+                {
+                  "title": "Price increases",
+                  "start_index": 44,
+                  "end_index": 44,
+                  "nodes": [
+                    {
+                      "title": "At more than current rate",
+                      "start_index": 44,
+                      "end_index": 44,
+                      "node_id": "0094",
+                      "summary": "The partial document presents survey data on price changes for various food and beverage categories\u2014Vegetables and Fruits, Fish, Meat, Milk, Ghee and Oil, Drinks and Tobacco, and Hotel and Restaurant\u2014across multiple survey periods from mid-2021 to mid-2023. For each period, it reports the percentage of respondents who observed price increases (categorized by intensity: more than current, similar to current, less than current), no changes, or declines in prices, along with their respective standard errors. The data appears to track consumer perceptions or market trends over time, with notable fluctuations in reported price changes across categories and survey periods."
+                    },
+                    {
+                      "title": "At similar to current rate",
+                      "start_index": 44,
+                      "end_index": 44,
+                      "node_id": "0095",
+                      "summary": "The partial document presents survey data on price changes for various food and beverage categories\u2014Vegetables and Fruits, Fish, Meat, Milk, Ghee and Oil, Drinks and Tobacco, and Hotel and Restaurant\u2014across multiple survey periods from mid-2021 to mid-2023. For each category, it reports the percentage of respondents who observed price increases (at varying rates: more than, similar to, or less than current rates), no changes, or declines in prices. Each percentage is accompanied by a standard error (SE) estimate. The data appears to track consumer perceptions or market trends over time, with specific focus on inflationary pressures and price volatility across different product groups."
+                    },
+                    {
+                      "title": "At less than current rate",
+                      "start_index": 44,
+                      "end_index": 44,
+                      "node_id": "0096",
+                      "summary": "The partial document presents survey data on price changes for various food and beverage categories\u2014Vegetables and Fruits, Fish, Meat, Milk, Ghee and Oil, Drinks and Tobacco, and Hotel and Restaurant\u2014across multiple survey periods from mid-2021 to mid-2023. For each category, it reports the percentage of respondents who observed price increases (further broken down by the degree of increase: more than current, similar to current, or less than current), no changes in prices, or declines in prices. Each percentage is accompanied by a standard error (SE) estimate. The data appears to track consumer perceptions or market trends over time, with specific focus on how price movements vary across different product groups and timeframes."
+                    }
+                  ],
+                  "node_id": "0093",
+                  "summary": "The partial document presents survey data on price changes for various food and beverage categories\u2014Vegetables and Fruits, Fish, Meat, Milk, Ghee and Oil, Drinks and Tobacco, and Hotel and Restaurant\u2014across multiple survey periods from mid-2021 to mid-2023. For each category, it reports the percentage of respondents who observed price increases (broken down by the degree of increase: more than current, similar to current, or less than current), no changes, or declines in prices. Each percentage is accompanied by a standard error (SE) estimate. The data appears to track consumer perceptions or reported price trends over time, likely for inflation or cost-of-living analysis. The document is structured with survey periods aligned to specific months and years, and includes a column for the general estimate and SE for each data point."
+                },
+                {
+                  "title": "No changes in prices",
+                  "start_index": 44,
+                  "end_index": 44,
+                  "node_id": "0097",
+                  "summary": "The partial document presents survey data on price changes for various food and beverage categories\u2014Vegetables and Fruits, Fish, Meat, Milk, Ghee and Oil, Drinks and Tobacco, and Hotel and Restaurant\u2014across multiple survey periods from mid-2021 to mid-2023. For each category, it reports the percentage of respondents who observed price increases (at varying rates: more than, similar to, or less than current rates), no changes, or declines in prices. Each percentage is accompanied by a standard error (SE) estimate. The data appears to track consumer perceptions or market trends over time, with specific focus on inflationary pressures and price volatility across different product groups."
+                },
+                {
+                  "title": "Decline in prices",
+                  "start_index": 44,
+                  "end_index": 44,
+                  "node_id": "0098",
+                  "summary": "The partial document presents survey data on price changes for various food and beverage categories\u2014Vegetables and Fruits, Fish, Meat, Milk, Ghee and Oil, Drinks and Tobacco, and Hotel and Restaurant\u2014across multiple survey periods from mid-2021 to mid-2023. For each category, it reports the percentage of respondents who observed price increases (at varying rates: more than current, similar to current, less than current), no changes, or declines in prices. Each percentage is accompanied by a standard error (SE) estimate. The data appears to track consumer perceptions or reported price trends over time, likely for inflation or cost-of-living analysis. The document is structured with survey periods aligned to specific months and years, and includes a column for the general estimate and SE for each data point."
+                }
+              ],
+              "node_id": "0092",
+              "summary": "The partial document presents survey data on price changes for various food and beverage categories\u2014Vegetables and Fruits, Fish, Meat, Milk, Ghee and Oil, Drinks and Tobacco, and Hotel and Restaurant\u2014across multiple survey periods from mid-2021 to mid-2023. For each category, it reports the percentage of respondents who observed price increases (broken down by the degree of increase: more than current, similar to current, or less than current), no changes, or declines in prices. Each percentage is accompanied by a standard error (SE) estimate. The data appears to track consumer perceptions or reported price trends over time, likely for inflation or cost-of-living analysis. The final row for \u201cHotel and Restaurant\u201d is incomplete or blank, suggesting data may be missing or not yet recorded."
+            },
+            {
+              "title": "Hotel and restaurant",
+              "start_index": 44,
+              "end_index": 45,
+              "node_id": "0099",
+              "summary": "The partial document presents survey data on price changes across various categories of goods and services over multiple time periods (from mid-2021 to mid-2023), expressed as percentages of respondents. It covers five main categories: Vegetables and Fruits, Fish, Meat, Milk, Ghee and Oil, Drinks and Tobacco, Hotel and Restaurant, Non-Food and Services, and Real Estate (Housing) prices. For each category, it details the percentage of respondents reporting price increases (further broken down by the degree of increase: more than current, similar to current, or less than current), no changes in prices, and declines in prices. Each percentage is accompanied by a standard error (SE) estimate. The data reflects trends in consumer price perceptions over time, likely used for inflation or cost-of-living analysis."
+            },
+            {
+              "title": "Survey Period ended Percentage of Respondents",
+              "start_index": 45,
+              "end_index": 45,
+              "nodes": [
+                {
+                  "title": "General Estimate SE Estimate SE Estimate SE Estimate SE Estimate SE Estimate SE Estimate SE Estimate SE",
+                  "start_index": 45,
+                  "end_index": 45,
+                  "nodes": [
+                    {
+                      "title": "Price increases",
+                      "start_index": 45,
+                      "end_index": 45,
+                      "nodes": [
+                        {
+                          "title": "At more than current rate",
+                          "start_index": 45,
+                          "end_index": 45,
+                          "node_id": "0103",
+                          "summary": "The partial document presents survey data on public perception of price changes across three major economic sectors\u2014General (including food and beverages), Non-Food and Services, and Real Estate (Housing)\u2014over multiple time periods from mid-2021 to mid-2023. For each sector, it reports the percentage of respondents who believe prices have increased, remained unchanged, or declined, further broken down by the degree of increase (more than current rate, similar to current rate, less than current rate). Each percentage is accompanied by a standard error (SE) estimate. The data reflects trends in consumer sentiment regarding inflation and pricing dynamics across different time frames, offering insight into shifting economic perceptions over time."
+                        },
+                        {
+                          "title": "At similar to current rate",
+                          "start_index": 45,
+                          "end_index": 45,
+                          "node_id": "0104",
+                          "summary": "The partial document presents survey data on public perception of price changes across three major economic sectors\u2014General (including food and beverages), Non-Food and Services, and Real Estate (Housing)\u2014over multiple time periods from mid-2021 to mid-2023. For each sector, it reports the percentage of respondents who believe prices have increased, remained unchanged, or declined, further broken down by the degree of increase (more than current rate, similar to current rate, less than current rate). Each percentage is accompanied by a standard error (SE) estimate. The data reflects trends in consumer sentiment regarding inflation and economic conditions over time."
+                        },
+                        {
+                          "title": "At less than current rate",
+                          "start_index": 45,
+                          "end_index": 45,
+                          "node_id": "0105",
+                          "summary": "The partial document presents survey data on perceived price changes across three major economic sectors\u2014General (including food and beverages), Non-Food and Services, and Real Estate (Housing)\u2014over multiple time periods from mid-2021 to mid-2023. For each sector, it reports the percentage of respondents who believe prices have increased, remained unchanged, or declined, further broken down by the degree of increase (more than current rate, similar to current rate, less than current rate). Each percentage is accompanied by a standard error (SE) estimate. The data reflects public sentiment on inflationary trends across different categories of goods and services over time, with notable variations in perception across sectors and timeframes."
+                        }
+                      ],
+                      "node_id": "0102",
+                      "summary": "The partial document presents survey data on public perception of price changes across three major economic sectors\u2014General (including food and beverages), Non-Food and Services, and Real Estate (Housing)\u2014over multiple time periods from mid-2021 to mid-2023. For each sector, it reports the percentage of respondents who believe prices have increased, remained unchanged, or declined, further broken down by the degree of increase (more than current rate, similar to current rate, less than current rate). Each percentage is accompanied by a standard error (SE) estimate. The data reflects trends in consumer sentiment regarding inflation and pricing dynamics over time, with notable variations across sectors and timeframes."
+                    },
+                    {
+                      "title": "No changes in prices",
+                      "start_index": 45,
+                      "end_index": 45,
+                      "node_id": "0106",
+                      "summary": "The partial document presents survey data on perceived price changes across three major economic sectors\u2014General (including food and beverages), Non-Food and Services, and Real Estate (Housing)\u2014over multiple time periods from mid-2021 to mid-2023. For each sector, it reports the percentage of respondents who believe prices have increased, remained unchanged, or declined, further broken down by the degree of increase (more than current rate, similar to current rate, less than current rate). Each percentage is accompanied by a standard error (SE) estimate. The data reflects public sentiment on inflation trends across different time frames, offering insight into how perceptions of price changes evolved over time."
+                    },
+                    {
+                      "title": "Decline in prices",
+                      "start_index": 45,
+                      "end_index": 45,
+                      "node_id": "0107",
+                      "summary": "The partial document presents survey data on perceived price changes across three major economic sectors\u2014General (including food and beverages), Non-Food and Services, and Real Estate (Housing)\u2014over multiple time periods from mid-2021 to mid-2023. For each sector, it reports the percentage of respondents who believe prices have increased, remained unchanged, or declined, further broken down by the degree of increase (more than current rate, similar to current rate, less than current rate). Each percentage is accompanied by a standard error (SE) estimate. The data reflects public sentiment on inflation trends across different time frames, offering insight into consumer perceptions of economic conditions over time."
+                    }
+                  ],
+                  "node_id": "0101",
+                  "summary": "The partial document presents survey data on perceived price changes across three major economic sectors\u2014General (including food and beverages), Non-Food and Services, and Real Estate (Housing)\u2014over multiple time periods from mid-2021 to mid-2023. For each sector, it reports the percentage of respondents who believe prices have increased, remained unchanged, or declined, further broken down by the degree of increase (more than current rate, similar to current rate, less than current rate). Each percentage is accompanied by a standard error (SE) estimate. The data reflects public sentiment on inflationary trends across different categories of goods and services over time, with notable variations in perception across sectors and timeframes."
+                },
+                {
+                  "title": "Non-Food and Services",
+                  "start_index": 45,
+                  "end_index": 45,
+                  "nodes": [
+                    {
+                      "title": "Price increases",
+                      "start_index": 45,
+                      "end_index": 45,
+                      "nodes": [
+                        {
+                          "title": "At more than current rate",
+                          "start_index": 45,
+                          "end_index": 45,
+                          "node_id": "0110",
+                          "summary": "The partial document presents survey data on public perception of price changes across three major economic sectors\u2014General (including food and beverages), Non-Food and Services, and Real Estate (Housing)\u2014over multiple time periods from mid-2021 to mid-2023. For each sector, it reports the percentage of respondents who believe prices have increased, remained unchanged, or declined, further broken down by the degree of increase (more than current rate, similar to current rate, less than current rate). Each percentage is accompanied by a standard error (SE) estimate. The data reflects trends in consumer sentiment regarding inflation and pricing dynamics across different time frames, offering insight into shifting economic perceptions over time."
+                        },
+                        {
+                          "title": "At similar to current rate",
+                          "start_index": 45,
+                          "end_index": 45,
+                          "node_id": "0111",
+                          "summary": "The partial document presents survey data on public perception of price changes across three major economic sectors\u2014General (including food and beverages), Non-Food and Services, and Real Estate (Housing)\u2014over multiple time periods from mid-2021 to mid-2023. For each sector, it reports the percentage of respondents who believe prices have increased, remained unchanged, or declined, further broken down by the degree of increase (more than current rate, similar to current rate, less than current rate). Each percentage is accompanied by a standard error (SE) estimate. The data reflects trends in consumer sentiment regarding inflation and pricing dynamics over time, with notable variations across sectors and survey periods."
+                        },
+                        {
+                          "title": "At less than current rate",
+                          "start_index": 45,
+                          "end_index": 45,
+                          "node_id": "0112",
+                          "summary": "The partial document presents survey data on perceived price changes across three major economic sectors\u2014General (including food and beverages), Non-Food and Services, and Real Estate (Housing)\u2014over multiple time periods from mid-2021 to mid-2023. For each sector, it reports the percentage of respondents who believe prices have increased, remained unchanged, or declined, further broken down by the degree of increase (more than current rate, similar to current rate, less than current rate). Each percentage is accompanied by a standard error (SE) estimate. The data reflects public sentiment on inflationary trends across different categories of goods and services over time, with notable variations in perception across sectors and timeframes."
+                        }
+                      ],
+                      "node_id": "0109",
+                      "summary": "The partial document presents survey data on perceived price changes across three major economic sectors\u2014General (including food and beverages), Non-Food and Services, and Real Estate (Housing)\u2014over multiple time periods from mid-2021 to mid-2023. For each sector, it reports the percentage of respondents who believe prices have increased, remained unchanged, or declined, further broken down by the degree of increase (more than current rate, similar to current rate, less than current rate). Each percentage is accompanied by a standard error (SE) estimate. The data reflects trends in consumer expectations regarding inflation and pricing dynamics across different time frames, offering insight into shifting economic sentiment."
+                    },
+                    {
+                      "title": "No changes in prices",
+                      "start_index": 45,
+                      "end_index": 45,
+                      "node_id": "0113",
+                      "summary": "The partial document presents survey data on public perception of price changes across three major economic sectors\u2014General (including food and beverages), Non-Food and Services, and Real Estate (Housing)\u2014over multiple time periods from mid-2021 to mid-2023. For each sector, it reports the percentage of respondents who believe prices have increased, remained unchanged, or declined, further broken down by the degree of increase (more than current rate, similar to current rate, less than current rate). Each percentage is accompanied by a standard error (SE) estimate. The data reflects trends in consumer sentiment regarding inflation and pricing dynamics over time, with notable variations across sectors and timeframes."
+                    },
+                    {
+                      "title": "Decline in prices",
+                      "start_index": 45,
+                      "end_index": 45,
+                      "node_id": "0114",
+                      "summary": "The partial document presents survey data on public perception of price changes across three major economic sectors\u2014General (including food and beverages), Non-Food and Services, and Real Estate (Housing)\u2014over multiple time periods from mid-2021 to mid-2023. For each sector, it reports the percentage of respondents who believe prices have increased, remained unchanged, or declined, further broken down by the degree of increase (more than current rate, similar to current rate, less than current rate). Each percentage is accompanied by a standard error (SE) estimate. The data reflects trends in consumer sentiment regarding inflation and pricing dynamics across different time frames, offering insight into shifting economic perceptions over time."
+                    }
+                  ],
+                  "node_id": "0108",
+                  "summary": "The partial document presents survey data on public perception of price changes across three major economic sectors\u2014General (including food and beverages), Non-Food and Services, and Real Estate (Housing)\u2014over multiple time periods from mid-2021 to mid-2023. For each sector, it reports the percentage of respondents who believe prices have increased, remained unchanged, or declined, further broken down by the degree of increase (more than current rate, similar to current rate, less than current rate). Each percentage is accompanied by a standard error (SE) estimate. The data reflects trends in consumer sentiment regarding inflation and pricing dynamics over time."
+                },
+                {
+                  "title": "Real Estate (Housing) prices",
+                  "start_index": 45,
+                  "end_index": 45,
+                  "nodes": [
+                    {
+                      "title": "Price increases",
+                      "start_index": 45,
+                      "end_index": 45,
+                      "nodes": [
+                        {
+                          "title": "At more than current rate",
+                          "start_index": 45,
+                          "end_index": 45,
+                          "node_id": "0117",
+                          "summary": "The partial document presents survey data on perceived price changes across three major economic sectors\u2014General (including food and beverages), Non-Food and Services, and Real Estate (Housing)\u2014over multiple time periods from mid-2021 to mid-2023. For each sector, it reports the percentage of respondents who believe prices have increased, remained unchanged, or declined, further broken down by the degree of increase (more than current rate, similar to current rate, less than current rate). Each percentage is accompanied by a standard error (SE) estimate. The data reflects public sentiment on inflationary trends across different categories of goods and services over time, with notable variations in perception across sectors and timeframes."
+                        },
+                        {
+                          "title": "At similar to current rate",
+                          "start_index": 45,
+                          "end_index": 45,
+                          "node_id": "0118",
+                          "summary": "The partial document presents survey data on public perception of price changes across three major economic sectors\u2014General (including food and beverages), Non-Food and Services, and Real Estate (Housing)\u2014over multiple time periods from mid-2021 to mid-2023. For each sector, it reports the percentage of respondents who believe prices have increased, remained unchanged, or declined, further broken down by the degree of increase (more than current rate, similar to current rate, less than current rate). Each percentage is accompanied by a standard error (SE) estimate. The data reflects trends in consumer sentiment regarding inflation and pricing dynamics over time."
+                        },
+                        {
+                          "title": "At less than current rate",
+                          "start_index": 45,
+                          "end_index": 45,
+                          "node_id": "0119",
+                          "summary": "The partial document presents survey data on public perception of price changes across three major economic sectors\u2014General (including food and beverages), Non-Food and Services, and Real Estate (Housing)\u2014over multiple time periods from mid-2021 to mid-2023. For each sector, it reports the percentage of respondents who believe prices have increased, remained unchanged, or declined, further broken down by the degree of increase (more than current rate, similar to current rate, less than current rate). Each percentage is accompanied by a standard error (SE) estimate. The data reflects trends in consumer sentiment regarding inflation and pricing dynamics across different time frames, offering insight into shifting economic perceptions over time."
+                        }
+                      ],
+                      "node_id": "0116",
+                      "summary": "The partial document presents survey data on public perception of price changes across three major economic sectors\u2014General (including food and beverages), Non-Food and Services, and Real Estate (Housing)\u2014over multiple time periods from mid-2021 to mid-2023. For each sector, it reports the percentage of respondents who believe prices have increased, remained unchanged, or declined, further broken down by the degree of increase (more than current rate, similar to current rate, less than current rate). Each percentage is accompanied by a standard error (SE) estimate. The data reflects trends in consumer sentiment regarding inflation and pricing dynamics over time, with notable variations across sectors and timeframes."
+                    },
+                    {
+                      "title": "No changes in prices",
+                      "start_index": 45,
+                      "end_index": 45,
+                      "node_id": "0120",
+                      "summary": "The partial document presents survey data on public perception of price changes across three major economic sectors\u2014General (including food and beverages), Non-Food and Services, and Real Estate (Housing)\u2014over multiple time periods from mid-2021 to mid-2023. For each sector, it reports the percentage of respondents who believe prices have increased, remained unchanged, or declined, further broken down by the perceived magnitude of change (more than current rate, similar to current rate, or less than current rate). Each percentage is accompanied by a standard error (SE) estimate. The data reflects trends in consumer sentiment regarding inflation and economic conditions over time."
+                    },
+                    {
+                      "title": "Decline in prices",
+                      "start_index": 45,
+                      "end_index": 46,
+                      "node_id": "0121",
+                      "summary": "The partial document presents survey data on household inflation expectations across different time periods (from mid-2021 to mid-2023), segmented by categories: General Price Levels, Non-Food and Services, and Real Estate (Housing) prices. For each category, it details the percentage of respondents expecting price increases (at varying rates: more than, similar to, or less than current rates), no changes, or declines in prices, along with standard errors. Additionally, it includes summary statistics (mean and median) for current perception and forward-looking expectations (three months and one year ahead). The data reflects trends in inflation expectations over time, with notable variations across sectors and timeframes."
+                    }
+                  ],
+                  "node_id": "0115",
+                  "summary": "The partial document presents survey data on perceived price changes across three major economic sectors\u2014General (including food and beverages), Non-Food and Services, and Real Estate (Housing)\u2014over multiple time periods from mid-2021 to mid-2023. For each sector, it reports the percentage of respondents who believe prices have increased, stayed the same, or declined, further broken down by the degree of increase (more than current rate, similar to current rate, less than current rate). Each percentage is accompanied by a standard error (SE) estimate. The data reflects public sentiment on inflation trends across different time frames, offering insight into how consumers perceive price movements in various categories over time."
+                }
+              ],
+              "node_id": "0100",
+              "summary": "The partial document presents survey data on public perception of price changes across three major economic sectors\u2014General (including food and beverages), Non-Food and Services, and Real Estate (Housing)\u2014over multiple time periods from mid-2021 to mid-2023. For each sector, it reports the percentage of respondents who believe prices have increased, remained unchanged, or declined, further broken down by the degree of increase (more than current rate, similar to current rate, less than current rate). Each percentage is accompanied by a standard error (SE) estimate. The data reflects trends in consumer sentiment regarding inflation and pricing dynamics over time."
+            },
+            {
+              "title": "Annex 9: Household Inflation Expectations - Current Perception, Three Months and One Year Ahead Expectations",
+              "start_index": 46,
+              "end_index": 46,
+              "nodes": [
+                {
+                  "title": "Current Perception Three Months ahead Expectation One Year ahead Expectation",
+                  "start_index": 46,
+                  "end_index": 46,
+                  "nodes": [
+                    {
+                      "title": "Mean Median Mean Median Mean Median",
+                      "start_index": 46,
+                      "end_index": 46,
+                      "node_id": "0124",
+                      "summary": "The partial document presents household inflation expectations across multiple time points from Mid-Feb 2021 to Mid-Jul 2023, covering current perception, three-month-ahead, and one-year-ahead expectations. For each period, it provides mean and median estimates along with their standard errors (SE). The data reveals trends in inflation expectations over time, with notable shifts such as higher expectations in early 2022 (e.g., 14.1% mean in Mid-Jul 2022) and a general decline toward 2023 (e.g., 10.0\u201312.5% range). The document also includes seasonal markers (e.g., Asar, Chait, Push, Asoj, Magh) likely indicating the corresponding months in the Nepali calendar."
+                    },
+                    {
+                      "title": "Estimate SE Estimate SE Estimate SE Estimate SE Estimate SE Estimate SE Estimate SE",
+                      "start_index": 46,
+                      "end_index": 46,
+                      "node_id": "0125",
+                      "summary": "The partial document presents household inflation expectations across multiple time points from Mid-Feb 2021 to Mid-Jul 2023, covering current perception, three-month-ahead, and one-year-ahead expectations. For each period, it provides mean and median estimates along with their standard errors (SE). The data reveals trends in inflation expectations over time, with notable shifts such as higher expectations in early 2022 (e.g., 14.1% mean in Mid-Jul 2022) and a general decline toward 2023 (e.g., 10.0\u201312.5% range). The document also includes seasonal markers (e.g., Asar, Chait, Push, Asoj, Magh) likely indicating the corresponding months in the Nepali calendar."
+                    }
+                  ],
+                  "node_id": "0123",
+                  "summary": "The partial document presents household inflation expectations across multiple time points from Mid-Feb 2021 to Mid-Jul 2023, covering current perception, three-month-ahead, and one-year-ahead expectations. For each period, it provides mean and median estimates along with their standard errors (SE). The data reveals trends in inflation expectations over time, with notable shifts such as higher expectations in early 2022 (e.g., 14.1% mean in Mid-Jul 2022) and a general decline toward 2023 (e.g., 10.0\u201312.5% range). The document also includes seasonal markers (e.g., Asar, Chait, Push, Asoj, Magh) likely indicating the corresponding months in the Nepali calendar."
+                }
+              ],
+              "node_id": "0122",
+              "summary": "The partial document presents household inflation expectations across multiple time points from Mid-Feb 2021 to Mid-Jul 2023, covering current perception, three-month-ahead, and one-year-ahead expectations. For each period, it provides mean and median estimates along with their standard errors (SE). The data reveals trends in inflation expectations over time, with notable shifts such as higher expectations in early 2022 (e.g., 14.1% mean in Mid-Jul 2022) and a general decline toward 2023 (e.g., 10.0\u201312.5% range). The document also includes seasonal markers (e.g., Asar, Chait, Push, Asoj, Magh) likely indicating the corresponding months in the Nepali calendar."
+            },
+            {
+              "title": "References",
+              "start_index": 47,
+              "end_index": 48,
+              "node_id": "0126",
+              "summary": "The partial document appears to be a bibliography or references section listing academic and institutional publications related to inflation, inflation expectations, and the history and role of central banks, including the Bank of England, European Central Bank, Reserve Bank of Australia, and Nepal Rastra Bank. It covers topics such as inflation projections, price stability, historical overviews of central banks, and inflation dynamics in emerging economies. The references span from 1981 to 2019, indicating a focus on long-term trends and policy analysis."
+            }
+          ],
+          "node_id": "0024",
+          "summary": "The partial document discusses trends in household inflation perceptions and expectations over time, focusing on median inflation rates based on current perception, three-month-ahead expectations, and one-year-ahead expectations. It highlights that inflation perception initially lagged behind expectations for both horizons but later diverged, peaking at 14% for the three-month horizon and showing a temporary overtake of one-year expectations in mid-2022. All perceptions eventually converged and stabilized around 12% by mid-2023. The document references graphical representations (Fig 2.5 and Fig 2.6) and directs readers to Annex 9 for detailed survey results."
+        }
+      ],
+      "node_id": "0020",
+      "summary": "The partial document discusses inflation expectations\u2014how individuals, businesses, and investors anticipate future price changes. It highlights their critical role in economic decision-making, including wage negotiations, pricing, real interest rates, and monetary policy. The document also emphasizes the importance of inflation expectations in assessing central bank credibility. It details a survey conducted by NRB (Nepal Rastra Bank) to measure these expectations, starting in early 2021 and expanding in scope over time, covering multiple cities and market centers. The survey uses a standardized questionnaire with four parts: collecting personal data, gathering qualitative perceptions on expected price changes over the next three months across categories (food, non-food, services, housing), assessing one-year-ahead expectations, and quantitatively measuring expectations for the current period, next three months, and one year. Observations show a general trend of declining expectations for significant price increases over the short and medium term, with notable differences across product categories\u2014food showing the highest inflation expectations, while real estate expectations have declined. Long-term (one-year) inflation expectations remain high, consistently above 90%."
+    }
+  ]
+}

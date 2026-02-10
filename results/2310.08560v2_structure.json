@@ -1,0 +1,203 @@
+{
+  "doc_name": "2310.08560v2.pdf",
+  "structure": [
+    {
+      "title": "Introduction",
+      "start_index": 1,
+      "end_index": 0,
+      "nodes": [
+        {
+          "title": "MemGPT: Towards LLMs as Operating Systems",
+          "start_index": 1,
+          "end_index": 0,
+          "node_id": "0001",
+          "summary": "The partial document does not contain any text to analyze or summarize."
+        },
+        {
+          "title": "Abstract",
+          "start_index": 1,
+          "end_index": 2,
+          "node_id": "0002",
+          "summary": "The partial document introduces MemGPT, an OS-inspired system designed to extend the context capabilities of large language models (LLMs) that are limited by fixed context windows. It proposes \u201cvirtual context management,\u201d drawing from traditional operating system memory hierarchies and paging mechanisms, to enable LLMs to handle long documents and multi-session conversations effectively. MemGPT manages memory tiers\u2014main context (like RAM) and external context (like disk)\u2014using function calls to read, write, and evict data as needed. It includes components such as system instructions, a working context for dynamic updates, and a FIFO queue for message history. The system enables LLMs to recall and reuse relevant external data without exceeding context limits, improving performance in document analysis and long-form conversational tasks. The paper also includes illustrative examples of how MemGPT manages memory pressure and retrieves context from persistent storage."
+        }
+      ],
+      "node_id": "0000",
+      "summary": "The partial document does not contain any text to analyze or summarize."
+    },
+    {
+      "title": "MemGPT (MemoryGPT)",
+      "start_index": 2,
+      "end_index": 4,
+      "nodes": [
+        {
+          "title": "Main context ( prompt tokens )",
+          "start_index": 4,
+          "end_index": 2,
+          "node_id": "0004",
+          "summary": "The partial document does not contain any text to analyze or summarize."
+        },
+        {
+          "title": "Queue Manager",
+          "start_index": 2,
+          "end_index": 2,
+          "node_id": "0005",
+          "summary": "The partial document introduces MemGPT, an OS-inspired framework designed to enable large language models (LLMs) to manage long-term memory and context effectively, overcoming the limitations of finite context windows. It presents MemGPT as an \u201cLLM operating system\u201d that mimics virtual memory by allowing the LLM to evict and retrieve data between main context (in-context prompt tokens) and external context (persistent storage). The system includes components such as working context for storing key facts, a FIFO queue for message history, and recall storage for archived data. MemGPT supports functions like context replacement, appending, and searching external memory, enabling conversational agents and document analysis to maintain persona consistency, long-term memory, and context awareness. The document also includes illustrative examples of MemGPT in action, such as managing a user\u2019s evolving relationship status and birthday memories, alongside system alerts and memory pressure handling."
+        },
+        {
+          "title": "Function executor (handling of completion tokens )",
+          "start_index": 2,
+          "end_index": 8,
+          "node_id": "0006",
+          "summary": "Error"
+        },
+        {
+          "title": "Control flow and function chaining",
+          "start_index": 8,
+          "end_index": 3,
+          "node_id": "0007",
+          "summary": "The partial document does not contain any text to analyze or summarize."
+        }
+      ],
+      "node_id": "0003",
+      "summary": "The partial document introduces MemGPT, an OS-inspired framework that enables large language models (LLMs) to manage their own memory and context, overcoming the limitations of fixed context windows. It presents a hierarchical memory system with main context (like RAM) and external context (like disk), managed via functions such as context replacement, appending, and recall storage. The system includes a FIFO queue for message history, a queue manager to handle context overflow and eviction, and a function executor to orchestrate memory operations autonomously. MemGPT is designed to handle long conversations and document analysis by intelligently retrieving, storing, and evicting data, while maintaining persona consistency and long-term memory. The document also includes illustrative examples of MemGPT in action, such as updating relationship status or recalling past events, and discusses experimental evaluations in conversational agents and document analysis."
+    },
+    {
+      "title": "Experiments",
+      "start_index": 3,
+      "end_index": 3,
+      "nodes": [
+        {
+          "title": "MemGPT for conversational agents",
+          "start_index": 3,
+          "end_index": 4,
+          "nodes": [
+            {
+              "title": "DEEP MEMORY RETRIEVAL TASK (CONSISTENCY)",
+              "start_index": 5,
+              "end_index": 5,
+              "node_id": "0010",
+              "summary": "The partial document introduces MemGPT, a system designed to enable large language models (LLMs) to function like operating systems by leveraging memory for long-term conversational consistency and engagement. It presents two key evaluation tasks: Deep Memory Retrieval (DMR), which tests the agent\u2019s ability to recall and accurately respond to information from prior conversations, and Conversation Opener, which assesses how well the agent generates personalized, engaging messages using accumulated conversational knowledge. Results show that MemGPT significantly outperforms fixed-context baselines across both tasks, demonstrating its ability to maintain coherence and personalize dialogue using full conversation history. The evaluation is conducted on the Multi-Session Chat (MSC) dataset, with metrics including ROUGE-L scores and similarity to gold persona labels. The document also explains the methodology for generating and evaluating responses, including the use of LLM judges and the design of memory retrieval mechanisms."
+            },
+            {
+              "title": "CONVERSATION OPENER TASK (ENGAGEMENT)",
+              "start_index": 5,
+              "end_index": 13,
+              "node_id": "0011",
+              "summary": "Error"
+            }
+          ],
+          "node_id": "0009",
+          "summary": "The partial document introduces MemGPT, a framework that enables large language models (LLMs) to function like operating systems by managing their own memory and context through a hierarchical memory system and function-based interactions. Key components include a fixed-context LLM processor augmented with read/write memory buffers (working context, recall storage, archival storage), a FIFO queue for context overflow management, and a queue manager that handles context eviction and summarization. The system uses function calls to move data between memory contexts, supports function chaining for multi-step retrieval, and includes self-directed memory editing guided by system instructions. MemGPT also manages context token limits via warning and flush thresholds, enabling intelligent memory management. The document further details control flow, event-driven inference, and experimental evaluations in conversational agents and document analysis, highlighting MemGPT\u2019s ability to handle long-context tasks through memory management, function chaining, and multi-hop retrieval."
+        },
+        {
+          "title": "MemGPT for document analysis",
+          "start_index": 13,
+          "end_index": 6,
+          "nodes": [
+            {
+              "title": "MULTI-DOCUMENT QUESTION-ANSWERING",
+              "start_index": 6,
+              "end_index": 7,
+              "node_id": "0013",
+              "summary": "The partial document introduces MemGPT, a framework designed to enable large language models (LLMs) to function as operating systems by leveraging external memory and iterative retrieval. Key points include: (1) MemGPT uses archival storage (e.g., PostgreSQL with vector search) to overcome context length limitations of LLMs, allowing scalable document analysis and reasoning across multiple documents. (2) It outperforms fixed-context baselines in document QA tasks by iteratively querying stored documents, effectively extending context without degradation. (3) MemGPT excels in nested key-value retrieval tasks, where it can chain multiple lookups across hierarchical data structures. (4) Performance is highly dependent on the underlying LLM (e.g., GPT-4 outperforms GPT-3.5), and MemGPT\u2019s memory architecture enables more verbose, persona-aware openers that rival or exceed human-written ones. (5) The document highlights limitations of current context-scaling methods and demonstrates how MemGPT\u2019s memory system provides a more flexible and effective alternative for complex, multi-document reasoning tasks."
+            },
+            {
+              "title": "NESTED KEY-VALUE RETRIEVAL (KV)",
+              "start_index": 7,
+              "end_index": 7,
+              "node_id": "0014",
+              "summary": "The partial document discusses MemGPT, a framework that enables large language models (LLMs) to function like operating systems by managing memory, context, and iterative retrieval. Key points include: MemGPT\u2019s ability to handle nested key-value retrieval tasks beyond the context window limits of standard LLMs; its use of archival storage to iteratively query and retrieve documents, effectively scaling context length; performance comparisons with GPT-3.5, GPT-4, and GPT-4 Turbo, showing MemGPT\u2019s superiority in nested tasks and its dependence on the underlying LLM\u2019s function calling capabilities; evaluation using document QA and nested KV tasks, with MemGPT outperforming fixed-context baselines by leveraging multiple retriever calls; and observations that MemGPT\u2019s performance degrades with GPT-3.5 but is strongest with GPT-4. The document also includes illustrative examples of MemGPT solving nested KV tasks through iterative archival storage queries."
+            }
+          ],
+          "node_id": "0012",
+          "summary": "The partial document does not contain any text to analyze or summarize."
+        }
+      ],
+      "node_id": "0008",
+      "summary": "The partial document describes MemGPT, a system that treats large language models (LLMs) as operating systems by augmenting them with a hierarchical memory system and function-based memory management. Key components include a fixed-context LLM with a finite token window, a FIFO queue for managing context overflow, and read/write storage systems (recall and archival storage). The system uses a queue manager to handle context overflow via eviction policies and warning messages, enabling the LLM to autonomously manage memory by moving data between contexts. Function calls, generated by the LLM\u2019s output, are interpreted and executed to move data between main context and external storage. The system supports function chaining for multi-step retrieval and includes a feedback loop that allows the LLM to learn from its actions. System instructions guide the LLM on how to interact with memory, including detailed memory hierarchy descriptions and function schemas. The design ensures awareness of context limits and implements pagination to prevent overflow during memory retrieval."
+    },
+    {
+      "title": "Related Work",
+      "start_index": 7,
+      "end_index": 8,
+      "node_id": "0015",
+      "summary": "The partial document introduces MemGPT, a novel system that treats large language models (LLMs) as operating systems to overcome the limitations of fixed context windows. It presents two key evaluation tasks: document QA, where MemGPT outperforms fixed-context baselines by iteratively retrieving and storing relevant documents, and nested key-value (KV) retrieval, where MemGPT successfully performs multi-hop lookups by repeatedly querying archival storage \u2014 a capability that baseline LLMs (GPT-3.5, GPT-4, GPT-4 Turbo) fail to replicate beyond 1\u20132 nesting levels. The document highlights MemGPT\u2019s hierarchical memory architecture, function calling for iterative retrieval, and its ability to simulate larger context windows. It also situates MemGPT within related work on long-context LLMs, retrieval-augmented models, and LLMs as agents, emphasizing its OS-inspired design for memory management and control flow. The conclusion underscores MemGPT\u2019s potential to unlock LLM capabilities under context constraints through OS-like techniques, with future directions including integration with databases, improved memory policies, and application to other domains with unbounded contexts."
+    },
+    {
+      "title": "Conclusion",
+      "start_index": 8,
+      "end_index": 8,
+      "nodes": [
+        {
+          "title": "References",
+          "start_index": 9,
+          "end_index": 10,
+          "node_id": "0017",
+          "summary": "The partial document is a bibliography or reference section from the paper \u201cMemGPT: Towards LLMs as Operating Systems.\u201d It lists numerous academic citations covering foundational and recent works in natural language processing, large language models (LLMs), and related fields such as long-document modeling, retrieval-augmented generation, context extension techniques, and LLM applications as agents or operating systems. The references span key papers from 2017 to 2023, including seminal works on transformers, BERT, Longformer, Reformer, and innovations like Retrieval-Augmented Generation (RAG), Chain-of-Thought prompting, and tools like Toolformer and React. These references collectively support the conceptual and technical background for MemGPT\u2019s vision of LLMs functioning as operating systems."
+        }
+      ],
+      "node_id": "0016",
+      "summary": "The partial document introduces MemGPT, a system that treats large language models (LLMs) as operating systems to overcome context length limitations. It highlights MemGPT\u2019s ability to handle multi-hop key-value lookups through hierarchical memory management, outperforming baseline LLMs like GPT-3.5 and GPT-4 in nested lookup tasks. The document also reviews related work in long-context LLMs, retrieval-augmented models, and LLMs as agents, positioning MemGPT\u2019s OS-inspired architecture as a novel approach to memory management and control flow. The conclusion emphasizes MemGPT\u2019s potential to unlock LLM capabilities in domains requiring long-term memory and context management, while opening avenues for future research integrating OS techniques into AI systems."
+    },
+    {
+      "title": "Appendix",
+      "start_index": 11,
+      "end_index": 10,
+      "nodes": [
+        {
+          "title": "Prompts and instructions",
+          "start_index": 11,
+          "end_index": 11,
+          "nodes": [
+            {
+              "title": "MEMGPT INSTRUCTIONS (DMR)",
+              "start_index": 11,
+              "end_index": 11,
+              "node_id": "0020",
+              "summary": "The partial document describes the appendix of the MemGPT paper, focusing on implementation details for dialogue memory recall (DMR) tasks. It outlines the prompts and instructions used for MemGPT\u2019s persona roleplay, emphasizing immersion and context-aware responses. It details baseline system prompts, the use of an LLM judge to evaluate answer correctness by comparing generated responses to gold answers, and the methodology for generating DMR dataset questions using a specific prompt and MSC dataset. The appendix also notes that full implementation details, including exact prompts, are available on the MemGPT research website."
+            },
+            {
+              "title": "LLM JUDGE (DMR / OPENER)",
+              "start_index": 11,
+              "end_index": 11,
+              "node_id": "0021",
+              "summary": "The partial document describes the appendix of the MemGPT paper, focusing on implementation details for dialogue-related tasks. It outlines the prompts and instructions used for the MemGPT persona (DMR), including how the AI should immerse itself in a role and respond using memory and conversation context. It also details the use of an LLM judge to evaluate answer correctness by comparing generated responses to ground truth answers, with specific criteria for what constitutes a correct response. Finally, it explains how the DMR dataset was generated using a prompt that instructs the model to create memory-challenging questions based on simulated dialogue and prior conversations."
+            },
+            {
+              "title": "SELF-INSTRUCT DMR DATASET GENERATION",
+              "start_index": 11,
+              "end_index": 11,
+              "node_id": "0022",
+              "summary": "The partial document describes the appendix of the MemGPT paper, focusing on implementation details for dialogue memory recall (DMR) tasks. It outlines the prompts and instructions used for MemGPT\u2019s persona roleplay, emphasizing immersion and context-based responses. It details baseline system prompts, the use of an LLM judge to evaluate answer correctness by comparing generated responses to gold standards, and the methodology for generating DMR dataset questions using a specific prompt and MSC dataset. The appendix also notes that full implementation details, including exact prompts, are available on the MemGPT research website."
+            },
+            {
+              "title": "DOCUMENT ANALYSIS INSTRUCTIONS",
+              "start_index": 11,
+              "end_index": 11,
+              "node_id": "0023",
+              "summary": "The partial document describes the appendix of the MemGPT paper, focusing on implementation details for dialogue memory recall (DMR) tasks. It outlines the prompts and instructions used for MemGPT\u2019s persona roleplay, emphasizing immersion and context-based responses. It details baseline system prompts, the use of an LLM judge to evaluate answer correctness by comparing generated responses to gold answers, and the methodology for generating DMR dataset questions using a specific prompt and MSC dataset. The appendix also notes that full implementation details, including exact prompts, are available on the MemGPT research website."
+            },
+            {
+              "title": "LLM JUDGE (DOCUMENT ANALYSIS)",
+              "start_index": 11,
+              "end_index": 11,
+              "node_id": "0024",
+              "summary": "The partial document describes the appendix of the MemGPT paper, focusing on implementation details for dialogue memory recall (DMR) tasks. It outlines the prompts and instructions used for MemGPT\u2019s persona roleplay, emphasizing immersion and context-aware responses. It details baseline system prompts, the use of an LLM judge to evaluate answer correctness by comparing generated responses to gold standards, and the methodology for generating DMR dataset questions using a specific prompt and MSC dataset. The appendix also notes that full implementation details, including exact prompts, are available on the MemGPT research website."
+            },
+            {
+              "title": "K/V TASK INSTRUCTIONS",
+              "start_index": 11,
+              "end_index": 13,
+              "node_id": "0025",
+              "summary": "The partial document details the implementation and evaluation methodology of MemGPT, focusing on how large language models (LLMs) can function as operating systems through memory-aware, persona-driven, and task-specific prompting. Key sections include: (1) instructions for MemGPT agents in dialogue and document analysis tasks, emphasizing role immersion and memory-based reasoning; (2) use of LLM judges to evaluate correctness of generated responses in both dialogue memory recall (DMR) and document QA tasks; (3) dataset generation protocols for DMR tasks, ensuring questions test actual memory recall from prior conversations rather than persona knowledge; (4) specific prompting for document analysis tasks requiring archival memory search and strict formatting; and (5) evaluation criteria for LLM judges in document analysis, ensuring answers are grounded in provided text and formatted correctly. The appendix also references full implementation details on the MemGPT research website."
+            }
+          ],
+          "node_id": "0019",
+          "summary": "The partial document describes the appendix of the MemGPT paper, focusing on implementation details for dialogue memory recall (DMR) tasks. It outlines the prompts and instructions used for MemGPT\u2019s persona roleplay, emphasizing immersion and context-aware responses. It details baseline system prompts, the use of an LLM judge to evaluate answer correctness by comparing generated responses to gold standards, and the methodology for generating DMR dataset questions using a specific prompt and MSC dataset. The appendix also notes that full implementation details, including exact prompts, are available on the MemGPT research website."
+        }
+      ],
+      "node_id": "0018",
+      "summary": "The partial document does not contain any text to analyze or summarize."
+    }
+  ]
+}
